@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T03:04:55+09:00",
+  "generatedAt": "2026-11-30T16:53:33+09:00",
   "articles": [
     {
       "id": "f6da9b7476ef2dee",
@@ -51,8 +51,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261122_10.html",
       "category": "other",
       "publishedAt": "2026-11-25T00:00:00+09:00",
-      "contentHash": "0ef35623b4753b10",
       "fetchedAt": "2026-11-22T20:01:57+09:00",
+      "contentHash": "0ef35623b4753b10",
       "updatedAt": "2026-11-25T11:13:17+09:00"
     },
     {
@@ -1022,6 +1022,72 @@
       "contentHash": "f383cbbbb800b851"
     },
     {
+      "id": "4f99567442f766c2",
+      "companyId": "shiki",
+      "title": "『王様の耳はロバの耳』サウンドトラック 発売・配信のお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038109.html",
+      "category": "streaming",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/04/roba_mtthmn_2026-thumb-500x373-40576.jpg",
+      "contentHash": "3461d2680a543115",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
+      "id": "55a3899bbaed0b1b",
+      "companyId": "shiki",
+      "title": "「四季の会」会員限定『ロボット・イン・ザ・ガーデン』京都公演 事前抽選販売について",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038112.html",
+      "category": "ticket",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/RIG_mtthmn_2026-thumb-500x373-40818.jpg",
+      "contentHash": "8476b571c8314f1d",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
+      "id": "5ede29e3502cecc8",
+      "companyId": "shiki",
+      "title": "「四季の会」会員限定『ウィキッド』東京公演 事前抽選販売について",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html",
+      "category": "ticket",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/02/0126cc96b2ed16e434a3b7cd5a73b0ca5a124b63-thumb-500x373-40215.jpg",
+      "contentHash": "c7d3524bb946d80c",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
+      "id": "944fea235a1d4507",
+      "companyId": "shiki",
+      "title": "続報！『ゴースト＆レディ』映画館上映",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038110.html",
+      "category": "streaming",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/11/gal_mtthmn-thumb-500x373-37144.jpg",
+      "contentHash": "fcbe8d3e3a19d3e0",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
+      "id": "cb3ba1aee882a371",
+      "companyId": "shiki",
+      "title": "「台本タブレット端末」貸出サービスのお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/036752.html",
+      "category": "other",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "b5819ec5b6d4c625",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
+    },
+    {
+      "id": "f759d128bcc66e5f",
+      "companyId": "shiki",
+      "title": "開場中の写真撮影について",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/033709.html",
+      "category": "other",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "d6367bed67e650c8",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
+    },
+    {
       "id": "1abd6bba02c46956",
       "companyId": "shiki",
       "title": "『エルコスの祈り』東京公演 明日28日（土）「四季の会」会員先行予約開始！",
@@ -1072,9 +1138,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038082.html",
       "category": "other",
       "publishedAt": "2026-11-18T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/2027calendar_cover-thumb-500x373-41799.jpg",
-      "contentHash": "333a3af63e26ce76",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "333a3af63e26ce76"
     },
     {
       "id": "54b17236d76825c3",
@@ -1083,9 +1149,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038042.html",
       "category": "ticket",
       "publishedAt": "2026-11-12T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2025/09/operaza_mtthmn_2025_LWE-thumb-500x373-39301.jpg",
-      "contentHash": "73dd05519a762807",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "73dd05519a762807"
     },
     {
       "id": "f102972b21c8945f",
@@ -1094,9 +1160,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038080.html",
       "category": "other",
       "publishedAt": "2026-11-07T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/e8d98f79fcfb5c1f2362f9868fa213dbbb2f4d62-thumb-500x373-41777.jpg",
-      "contentHash": "0356ab2017d24f87",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "0356ab2017d24f87"
     },
     {
       "id": "73012cb06746fb3c",
@@ -1105,9 +1171,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038077.html",
       "category": "other",
       "publishedAt": "2026-11-05T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/261104MMhiroshima_3500_thmn-thumb-500x373-41770.jpg",
-      "contentHash": "79d53d1b2cb99706",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "79d53d1b2cb99706"
     },
     {
       "id": "322475116ffc4cdd",
@@ -1116,9 +1182,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038078.html",
       "category": "other",
       "publishedAt": "2026-11-04T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/RIG_mtthmn_2026-thumb-500x373-40818.jpg",
-      "contentHash": "195de57f5e9af5a2",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "195de57f5e9af5a2"
     },
     {
       "id": "e2ea68608b65e10f",
@@ -1127,9 +1193,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038076.html",
       "category": "streaming",
       "publishedAt": "2026-10-30T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/11/gal_mtthmn-thumb-500x373-37144.jpg",
-      "contentHash": "591ad68ac280959d",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "591ad68ac280959d"
     },
     {
       "id": "33bd1b441932f90a",
@@ -1317,28 +1383,6 @@
       "fetchedAt": "2026-09-30T15:34:30+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2025/06/operaza_mtthmn_2025-thumb-500x373-38718.jpg",
       "contentHash": "447c6285fa1eeb98"
-    },
-    {
-      "id": "cb3ba1aee882a371",
-      "companyId": "shiki",
-      "title": "「台本タブレット端末」貸出サービスのお知らせ",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/036752.html",
-      "category": "other",
-      "publishedAt": "2026-09-30T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "b5819ec5b6d4c625"
-    },
-    {
-      "id": "f759d128bcc66e5f",
-      "companyId": "shiki",
-      "title": "開場中の写真撮影について",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/033709.html",
-      "category": "other",
-      "publishedAt": "2026-09-30T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "d6367bed67e650c8"
     },
     {
       "id": "a0ac42898cec5270",

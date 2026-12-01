@@ -1,7 +1,89 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:53:33+09:00",
+  "generatedAt": "2026-12-01T19:39:13+09:00",
   "articles": [
+    {
+      "id": "3c35c3f4b5ae5c9a",
+      "companyId": "takarazuka",
+      "title": "（再）11月23日～12月11日 宝塚大劇場休演期間中の各施設の営業について",
+      "url": "https://kageki.hankyu.co.jp/news/20261119_006.html",
+      "category": "other",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "7a9a8865007904f2",
+      "fetchedAt": "2026-11-19T12:09:15+09:00",
+      "updatedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "1cf4a8c01cd1c05c",
+      "companyId": "takarazuka",
+      "title": "（追）動画配信サービス“TAKARAZUKA SQUARE【タカスク】”タカラット2倍キャンペーン実施＆パック販売のお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261027_009.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "d9818b7f93de19df",
+      "fetchedAt": "2026-10-28T14:23:13+09:00",
+      "updatedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "123f9795f35752ef",
+      "companyId": "takarazuka",
+      "title": "宝塚友の会「チケット先行販売のお知らせ」について",
+      "url": "https://kageki.hankyu.co.jp/news/20261201_004.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "f4c86768d7df206e",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "68e6f5b0040724ce",
+      "companyId": "takarazuka",
+      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
+      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "f406c990ffa40fa2",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "bab8975ed21ae9ea",
+      "companyId": "takarazuka",
+      "title": "＜タカラヅカ・スカイ・ステージ＞1月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/skystage_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "4440c7dcc53b955e",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "f464551bd319cce7",
+      "companyId": "takarazuka",
+      "title": "＜動画配信サービス タカラヅカ・オン・デマンド＞12月1日配信開始のラインアップ（花の業平（'25年月組・全国）他）",
+      "url": "https://kageki.hankyu.co.jp/news/vod_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "2d510ae902085603",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "f4a48f24485b5404",
+      "companyId": "takarazuka",
+      "title": "＜宝塚歌劇共通ID＋ チケット先行販売＞宙組 宝塚大劇場公演『The London Way』『Ivresse Vague』",
+      "url": "https://kageki.hankyu.co.jp/news/20261201_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "06086096c3eda75e",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "977b955a8bf893e4",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
+      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
+      "category": "other",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "contentHash": "9dcf079458bbf67e",
+      "fetchedAt": "2026-11-25T21:33:58+09:00"
+    },
     {
       "id": "f6da9b7476ef2dee",
       "companyId": "takarazuka",
@@ -56,16 +138,6 @@
       "updatedAt": "2026-11-25T11:13:17+09:00"
     },
     {
-      "id": "977b955a8bf893e4",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
-      "category": "other",
-      "publishedAt": "2026-11-25T00:00:00+09:00",
-      "contentHash": "9dcf079458bbf67e",
-      "fetchedAt": "2026-11-25T21:33:58+09:00"
-    },
-    {
       "id": "aefb379fc78621bb",
       "companyId": "takarazuka",
       "title": "＜宝塚友の会 チケット先行販売「第1抽選方式」＞星組 東京国際フォーラム ホールC公演『大奥』",
@@ -92,8 +164,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261124_001.html",
       "category": "streaming",
       "publishedAt": "2026-11-24T00:00:00+09:00",
-      "contentHash": "f406c990ffa40fa2",
-      "fetchedAt": "2026-11-25T02:28:22+09:00"
+      "fetchedAt": "2026-11-25T02:28:22+09:00",
+      "contentHash": "f406c990ffa40fa2"
     },
     {
       "id": "f67e7e692399c149",
@@ -220,16 +292,6 @@
       "publishedAt": "2026-11-19T00:00:00+09:00",
       "contentHash": "6a4b3f293c62f380",
       "fetchedAt": "2026-11-19T21:48:31+09:00"
-    },
-    {
-      "id": "3c35c3f4b5ae5c9a",
-      "companyId": "takarazuka",
-      "title": "11月23日～12月11日 宝塚大劇場休演期間中の各施設の営業について",
-      "url": "https://kageki.hankyu.co.jp/news/20261119_006.html",
-      "category": "other",
-      "publishedAt": "2026-11-19T00:00:00+09:00",
-      "contentHash": "bf8d271f1453cd5c",
-      "fetchedAt": "2026-11-19T12:09:15+09:00"
     },
     {
       "id": "823c6d45c6269f30",
@@ -683,8 +745,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261101_003.html",
       "category": "streaming",
       "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "ba9080fbfcb9fe30",
-      "fetchedAt": "2026-11-01T18:05:39+09:00"
+      "fetchedAt": "2026-11-01T18:05:39+09:00",
+      "contentHash": "ba9080fbfcb9fe30"
     },
     {
       "id": "cde5198d3832ba23",
@@ -871,16 +933,6 @@
       "contentHash": "fbc4003741755f9d"
     },
     {
-      "id": "1cf4a8c01cd1c05c",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”タカラット2倍キャンペーン実施＆パック販売のお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261027_009.html",
-      "category": "streaming",
-      "publishedAt": "2026-10-27T00:00:00+09:00",
-      "contentHash": "743e96e97aa73576",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
       "id": "271828bf22bccc24",
       "companyId": "takarazuka",
       "title": "＜カスタマイズCD＞星組配信人気曲追加のお知らせ（キャトルレーヴ東京店）",
@@ -971,55 +1023,26 @@
       "contentHash": "52b5b6cfc120de95"
     },
     {
-      "id": "07b81ac8c5dc8a32",
-      "companyId": "takarazuka",
-      "title": "（追）＜ライブ中継・ライブ配信＞星組公演『RRR × TAKA”R”AZUKA ～√Rama～』",
-      "url": "https://kageki.hankyu.co.jp/news/20260801_005.html",
-      "category": "streaming",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "contentHash": "6b916718c732d365",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
-    },
-    {
-      "id": "47165f6cf3e7fbc6",
-      "companyId": "takarazuka",
-      "title": "チケット不正転売禁止法違反による検挙事案について（2026年10月22日）",
-      "url": "https://kageki.hankyu.co.jp/news/20261022_004.html",
-      "category": "ticket",
-      "publishedAt": "2026-10-22T00:00:00+09:00",
-      "contentHash": "b72e78b2e5a7954e",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "bf03e4212d47ca5e",
-      "companyId": "takarazuka",
-      "title": "（追）ル・サンク特別編集 月組東急シアターオーブ公演『NINE』好評発売中！",
-      "url": "https://kageki.hankyu.co.jp/news/20260912_002.html",
+      "id": "8215f375c8a3d509",
+      "companyId": "shiki",
+      "title": "『ライオンキング』海外クリエイティブスタッフによる稽古が行われました",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038130.html",
       "category": "other",
-      "publishedAt": "2026-10-21T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "contentHash": "e99516884ad214a0",
-      "updatedAt": "2026-10-21T10:29:27+09:00"
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/261201_lk_news_00_thum-thumb-500x373-41883.jpg",
+      "contentHash": "08409e212ae342c9",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
-      "id": "ed5cd972fe583e3c",
-      "companyId": "takarazuka",
-      "title": "＜初日舞台映像＞花組公演『エリザベート－愛と死の輪舞－』",
-      "url": "https://youtu.be/Q_cTCz_YNEU",
-      "category": "other",
-      "publishedAt": "2026-10-21T00:00:00+09:00",
-      "fetchedAt": "2026-10-21T16:26:24+09:00",
-      "contentHash": "37bd1c1644a343e2"
-    },
-    {
-      "id": "7f19334aca837599",
-      "companyId": "takarazuka",
-      "title": "＜宝塚友の会 チケット先行販売「第1抽選方式」＞雪組 東京国際フォーラム ホールC公演『Monte-Cristo －le spectacle musical－』",
-      "url": "https://kageki.hankyu.co.jp/news/20261021_003.html",
+      "id": "be894d2febd71752",
+      "companyId": "shiki",
+      "title": "2028年度＜経営スタッフ＞新卒採用 受付開始のお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038136.html",
       "category": "ticket",
-      "publishedAt": "2026-10-21T00:00:00+09:00",
-      "fetchedAt": "2026-10-21T10:29:27+09:00",
-      "contentHash": "f383cbbbb800b851"
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "9b402091aacbe114",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "4f99567442f766c2",
@@ -1116,9 +1139,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038081.html",
       "category": "cast",
       "publishedAt": "2026-11-26T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/261117_cats_media_pr-thumb-500x373-41791.jpg",
-      "contentHash": "8283e2b74fdc0451",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "8283e2b74fdc0451"
     },
     {
       "id": "16097c2453910b48",
@@ -1127,9 +1150,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038083.html",
       "category": "other",
       "publishedAt": "2026-11-24T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/MM01_hiroshima_news_thum-thumb-500x373-41804.jpg",
-      "contentHash": "87a640603c288802",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "87a640603c288802"
     },
     {
       "id": "9bf1cb1550b896f1",
@@ -2442,6 +2465,16 @@
       "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
+      "id": "4639accd5a982e4e",
+      "companyId": "shinkansen",
+      "title": "／髑髏城／上演時間のお知らせ",
+      "url": "https://blog.vi-shinkansen.co.jp/?p=14088",
+      "category": "schedule",
+      "publishedAt": "2026-12-01T12:00:00+09:00",
+      "contentHash": "a1333375cbb8a311",
+      "fetchedAt": "2026-11-13T15:28:51+09:00"
+    },
+    {
       "id": "0d10443b34a7420c",
       "companyId": "shinkansen",
       "title": "／髑髏城／【東京】桟敷席・１等席（カメラ機材開放分）販売（先着）決定！",
@@ -2521,16 +2554,6 @@
       "publishedAt": "2026-11-13T19:30:00+09:00",
       "contentHash": "4a8b84fd21033ad7",
       "fetchedAt": "2026-11-14T00:17:33+09:00"
-    },
-    {
-      "id": "4639accd5a982e4e",
-      "companyId": "shinkansen",
-      "title": "／髑髏城／上演時間のお知らせ",
-      "url": "https://blog.vi-shinkansen.co.jp/?p=14088",
-      "category": "schedule",
-      "publishedAt": "2026-11-13T12:00:00+09:00",
-      "contentHash": "a1333375cbb8a311",
-      "fetchedAt": "2026-11-13T15:28:51+09:00"
     },
     {
       "id": "79258093bff1c9a8",

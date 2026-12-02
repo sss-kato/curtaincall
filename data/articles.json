@@ -1,7 +1,47 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:39:13+09:00",
+  "generatedAt": "2026-12-02T17:44:39+09:00",
   "articles": [
+    {
+      "id": "21a8123111f37afd",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「第2抽選方式」＞宙組 宝塚大劇場公演『The London Way』『Ivresse Vague』",
+      "url": "https://kageki.hankyu.co.jp/news/20261202_003.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-02T00:00:00+09:00",
+      "contentHash": "5ed9c08de0889a4f",
+      "fetchedAt": "2026-12-02T17:44:39+09:00"
+    },
+    {
+      "id": "41023591abe24486",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「第1抽選方式」＞月組 東京宝塚劇場公演『天穹のアルテミス』『Belle Époque』",
+      "url": "https://kageki.hankyu.co.jp/news/20261202_004.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-02T00:00:00+09:00",
+      "contentHash": "f09f464ed93a36af",
+      "fetchedAt": "2026-12-02T17:44:39+09:00"
+    },
+    {
+      "id": "46386a0e44becd79",
+      "companyId": "takarazuka",
+      "title": "（再）宝塚歌劇公式アプリ「宝塚歌劇Pocket」における推奨動作環境の変更について",
+      "url": "https://kageki.hankyu.co.jp/news/20261003_001.html",
+      "category": "other",
+      "publishedAt": "2026-12-02T00:00:00+09:00",
+      "contentHash": "1c54667e166c076e",
+      "fetchedAt": "2026-12-02T17:44:39+09:00"
+    },
+    {
+      "id": "8cf1acf1855fca8c",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「第2抽選方式」＞星組 東京国際フォーラム ホールC公演『大奥』",
+      "url": "https://kageki.hankyu.co.jp/news/20261202_002.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-02T00:00:00+09:00",
+      "contentHash": "598251459e2fe577",
+      "fetchedAt": "2026-12-02T17:44:39+09:00"
+    },
     {
       "id": "3c35c3f4b5ae5c9a",
       "companyId": "takarazuka",
@@ -144,8 +184,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261125_003.html",
       "category": "ticket",
       "publishedAt": "2026-11-25T00:00:00+09:00",
-      "contentHash": "864b95e3a2af2f6e",
-      "fetchedAt": "2026-11-25T11:13:17+09:00"
+      "fetchedAt": "2026-11-25T11:13:17+09:00",
+      "contentHash": "864b95e3a2af2f6e"
     },
     {
       "id": "c3eb0f286f54f384",
@@ -154,8 +194,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261125_004.html",
       "category": "ticket",
       "publishedAt": "2026-11-25T00:00:00+09:00",
-      "contentHash": "d5b67bceb847e536",
-      "fetchedAt": "2026-11-25T11:13:17+09:00"
+      "fetchedAt": "2026-11-25T11:13:17+09:00",
+      "contentHash": "d5b67bceb847e536"
     },
     {
       "id": "90414361ee4a9d7c",
@@ -735,8 +775,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261101_001.html",
       "category": "ticket",
       "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "c56209ef0406237d",
-      "fetchedAt": "2026-11-01T18:05:39+09:00"
+      "fetchedAt": "2026-11-01T18:05:39+09:00",
+      "contentHash": "c56209ef0406237d"
     },
     {
       "id": "c4e90481b399562c",
@@ -981,46 +1021,6 @@
       "publishedAt": "2026-10-24T00:00:00+09:00",
       "contentHash": "ff1806cf868c7b4c",
       "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "1094556827f4ed78",
-      "companyId": "takarazuka",
-      "title": "月組 退団者のお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261023_002.html",
-      "category": "person",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "contentHash": "ae7a74255c78e5c1",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "502a91c7f55eeca4",
-      "companyId": "takarazuka",
-      "title": "＜ブルーレイ・CD＞鳳月杏 退団記念 メモリアルキャンペーン実施のお知らせ",
-      "url": "https://www.tca-pictures.net/shop/press/2610_hozuki_campaign.html",
-      "category": "streaming",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "contentHash": "4948cda73cd9f146",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "8ee812f837528b4a",
-      "companyId": "takarazuka",
-      "title": "月組 宝塚大劇場／東京宝塚劇場公演 休演者のお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261023_007.html",
-      "category": "other",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "contentHash": "a24a617a3c0a1fd6",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "c7efaf827d6381cc",
-      "companyId": "takarazuka",
-      "title": "（宝塚友の会会員様対象）宝塚歌劇カスタマープログラムWチャンスについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261023_005.html",
-      "category": "ticket",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "52b5b6cfc120de95"
     },
     {
       "id": "8215f375c8a3d509",

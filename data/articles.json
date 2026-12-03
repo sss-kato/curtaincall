@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:44:39+09:00",
+  "generatedAt": "2026-12-03T20:16:17+09:00",
   "articles": [
+    {
+      "id": "9c1b2b85a9bced2a",
+      "companyId": "takarazuka",
+      "title": "＜一部の配役決定＞雪組 宝塚大劇場／東京宝塚劇場公演『陽炎のごとく』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/kageronogotoku/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-03T00:00:00+09:00",
+      "contentHash": "a3862e1f0b138e0e",
+      "fetchedAt": "2026-12-03T20:16:17+09:00"
+    },
     {
       "id": "21a8123111f37afd",
       "companyId": "takarazuka",
@@ -288,8 +298,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261020_003.html",
       "category": "other",
       "publishedAt": "2026-11-19T00:00:00+09:00",
-      "contentHash": "35393fe3335f604d",
       "fetchedAt": "2026-10-20T18:56:22+09:00",
+      "contentHash": "35393fe3335f604d",
       "updatedAt": "2026-11-19T12:09:15+09:00"
     },
     {
@@ -299,8 +309,8 @@
       "url": "https://shop.tca-pictures.net/shop/c/cbook/",
       "category": "other",
       "publishedAt": "2026-11-19T00:00:00+09:00",
-      "contentHash": "a608ff8e4b3ddefa",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "contentHash": "a608ff8e4b3ddefa",
       "updatedAt": "2026-11-19T12:09:15+09:00"
     },
     {
@@ -1011,16 +1021,6 @@
       "publishedAt": "2026-10-24T00:00:00+09:00",
       "fetchedAt": "2026-10-28T14:23:13+09:00",
       "contentHash": "0db793f367d9cab3"
-    },
-    {
-      "id": "1d2b1f45f68897dd",
-      "companyId": "takarazuka",
-      "title": "＜初日舞台映像（ロング）＞花組公演『エリザベート－愛と死の輪舞－』",
-      "url": "https://youtu.be/x2-1a2xuzuQ",
-      "category": "other",
-      "publishedAt": "2026-10-24T00:00:00+09:00",
-      "contentHash": "ff1806cf868c7b4c",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
     },
     {
       "id": "8215f375c8a3d509",
@@ -1969,6 +1969,36 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "35dd208bf4d5a76e",
+      "companyId": "horipro",
+      "title": "【先着販売】詩と音楽の光景『エレクトラ』東京公演 舞台見学ツアー",
+      "url": "https://horipro-stage.jp/news/electra20261203/",
+      "category": "other",
+      "publishedAt": "2026-12-03T16:59:00+09:00",
+      "contentHash": "a01df4990abdd079",
+      "fetchedAt": "2026-12-03T20:16:17+09:00"
+    },
+    {
+      "id": "c4377e492e14b249",
+      "companyId": "horipro",
+      "title": "【重要】ホリプロステージ長期未利用会員の退会処理に関するお知らせ",
+      "url": "https://horipro-stage.jp/news/info_20261203/",
+      "category": "other",
+      "publishedAt": "2026-12-03T11:34:49+09:00",
+      "contentHash": "8dd1d416aa6922f7",
+      "fetchedAt": "2026-12-03T20:16:17+09:00"
+    },
+    {
+      "id": "8ef659fdb87bf188",
+      "companyId": "horipro",
+      "title": "舞台『奇跡の人』チケット販売詳細",
+      "url": "https://horipro-stage.jp/news/kisekinohito2027_ticket/",
+      "category": "ticket",
+      "publishedAt": "2026-12-03T05:59:00+09:00",
+      "contentHash": "b703e0ed2f852129",
+      "fetchedAt": "2026-12-03T20:16:17+09:00"
+    },
+    {
       "id": "474e83f6af747cc2",
       "companyId": "horipro",
       "title": "【抽選でご招待】舞台『組曲虐殺』製作発表12月15日(火)開催決定！",
@@ -2025,8 +2055,8 @@
       "url": "https://horipro-stage.jp/news/passion2026_information/",
       "category": "other",
       "publishedAt": "2026-10-16T17:59:00+09:00",
-      "contentHash": "80f3c43cba01e016",
-      "fetchedAt": "2026-10-16T20:12:45+09:00"
+      "fetchedAt": "2026-10-16T20:12:45+09:00",
+      "contentHash": "80f3c43cba01e016"
     },
     {
       "id": "1245a7e905f1e42e",
@@ -2075,8 +2105,8 @@
       "url": "https://horipro-stage.jp/news/sweeneytodd2027_ticket/",
       "category": "ticket",
       "publishedAt": "2026-09-29T10:59:00+09:00",
-      "contentHash": "8acf0e4917ca694e",
-      "fetchedAt": "2026-09-29T17:18:55+09:00"
+      "fetchedAt": "2026-09-29T17:18:55+09:00",
+      "contentHash": "8acf0e4917ca694e"
     },
     {
       "id": "e5c13c9cbf0a76d6",
@@ -2085,8 +2115,8 @@
       "url": "https://horipro-stage.jp/hpcc_refund/",
       "category": "other",
       "publishedAt": "2026-09-08T18:04:51+09:00",
-      "contentHash": "c5f5cd9d5b5d8ca5",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "contentHash": "c5f5cd9d5b5d8ca5"
     },
     {
       "id": "a48e1030f8e4494c",

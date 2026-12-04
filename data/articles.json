@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:45:01+09:00",
+  "generatedAt": "2026-12-05T01:52:06+09:00",
   "articles": [
     {
       "id": "683d00377268f468",
@@ -23,6 +23,16 @@
       "contentHash": "4c81079b7f7de684",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "updatedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "2624c8b0d8233946",
+      "companyId": "takarazuka",
+      "title": "＜一般前売＞雪組 宝塚バウホール公演『Snowing!!』",
+      "url": "https://kageki.hankyu.co.jp/news/20261204_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "16aeb85d3671cecc",
+      "fetchedAt": "2026-12-05T01:52:06+09:00"
     },
     {
       "id": "07b81ac8c5dc8a32",
@@ -1012,16 +1022,6 @@
       "publishedAt": "2026-10-27T00:00:00+09:00",
       "contentHash": "4e8ca4f865303a90",
       "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "56d6c8d195e48bf9",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇カスタマープログラム システムメンテナンスについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261027_10.html",
-      "category": "other",
-      "publishedAt": "2026-10-27T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "cdde17a619d945be"
     },
     {
       "id": "8215f375c8a3d509",

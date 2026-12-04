@@ -1,7 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:16:17+09:00",
+  "generatedAt": "2026-12-04T16:45:01+09:00",
   "articles": [
+    {
+      "id": "683d00377268f468",
+      "companyId": "takarazuka",
+      "title": "（追）＜ライブ中継・ライブ配信＞月組公演『天穹のアルテミス』『Belle Époque』",
+      "url": "https://kageki.hankyu.co.jp/news/20261114_004.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "98e4250abc245b3c",
+      "fetchedAt": "2026-11-14T11:13:08+09:00",
+      "updatedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "9b14899c0c410247",
+      "companyId": "takarazuka",
+      "title": "「歌劇12月号」発売【ebooksタカラヅカでも同時発売！】",
+      "url": "https://shop.tca-pictures.net/shop/c/cbook/",
+      "category": "other",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "4c81079b7f7de684",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "updatedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "07b81ac8c5dc8a32",
+      "companyId": "takarazuka",
+      "title": "（追）＜ライブ中継・ライブ配信＞星組公演『RRR × TAKA”R”AZUKA ～√Rama～』",
+      "url": "https://kageki.hankyu.co.jp/news/20260801_005.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "6b916718c732d365",
+      "fetchedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "56374204b59baccc",
+      "companyId": "takarazuka",
+      "title": "＜一部の配役決定＞星組 東京国際フォーラム ホールC／梅田芸術劇場メインホール公演『大奥』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/ooku/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "5f4ca0a56450760c",
+      "fetchedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "14a8d8c0a174a01f",
+      "companyId": "takarazuka",
+      "title": "メディア出演情報",
+      "url": "https://kageki.hankyu.co.jp/news/tv_radio.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "8b95bc28f2e1ffe9",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
+    },
     {
       "id": "9c1b2b85a9bced2a",
       "companyId": "takarazuka",
@@ -152,8 +204,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261127_004.html",
       "category": "new_work",
       "publishedAt": "2026-11-27T00:00:00+09:00",
-      "contentHash": "92aca349febf0b23",
-      "fetchedAt": "2026-11-27T17:03:52+09:00"
+      "fetchedAt": "2026-11-27T17:03:52+09:00",
+      "contentHash": "92aca349febf0b23"
     },
     {
       "id": "c33e14ba43e81f8d",
@@ -300,17 +352,6 @@
       "publishedAt": "2026-11-19T00:00:00+09:00",
       "fetchedAt": "2026-10-20T18:56:22+09:00",
       "contentHash": "35393fe3335f604d",
-      "updatedAt": "2026-11-19T12:09:15+09:00"
-    },
-    {
-      "id": "9b14899c0c410247",
-      "companyId": "takarazuka",
-      "title": "「宝塚GRAPH12月号」発売【ebooksタカラヅカでも同時発売！】",
-      "url": "https://shop.tca-pictures.net/shop/c/cbook/",
-      "category": "other",
-      "publishedAt": "2026-11-19T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "contentHash": "a608ff8e4b3ddefa",
       "updatedAt": "2026-11-19T12:09:15+09:00"
     },
     {
@@ -495,16 +536,6 @@
       "fetchedAt": "2026-11-14T19:04:39+09:00"
     },
     {
-      "id": "683d00377268f468",
-      "companyId": "takarazuka",
-      "title": "＜ライブ中継・ライブ配信＞月組公演『天穹のアルテミス』『Belle Époque』",
-      "url": "https://kageki.hankyu.co.jp/news/20261114_004.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-14T00:00:00+09:00",
-      "contentHash": "132d8b814d67fdc7",
-      "fetchedAt": "2026-11-14T11:13:08+09:00"
-    },
-    {
       "id": "78a86f4cfde1b267",
       "companyId": "takarazuka",
       "title": "（追）ライブマルチアングル配信の実施について",
@@ -663,7 +694,7 @@
       "title": "（追）「TAKARAZUKA Christmas Festa －心きらめく冬の祝祭－」の開催について",
       "url": "https://kageki.hankyu.co.jp/news/20261021_10.html",
       "category": "other",
-      "publishedAt": "2026-11-27T00:00:00+09:00",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
       "contentHash": "1bdc8b0d447508b7",
       "fetchedAt": "2026-10-21T16:26:24+09:00",
       "updatedAt": "2026-11-06T15:20:54+09:00"
@@ -717,16 +748,6 @@
       "publishedAt": "2026-11-05T00:00:00+09:00",
       "contentHash": "b69b3d694d67b993",
       "fetchedAt": "2026-11-05T19:42:01+09:00"
-    },
-    {
-      "id": "14a8d8c0a174a01f",
-      "companyId": "takarazuka",
-      "title": "メディア出演情報",
-      "url": "https://kageki.hankyu.co.jp/news/tv_radio.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-05T00:00:00+09:00",
-      "contentHash": "8b95bc28f2e1ffe9",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
       "id": "0c408450c2db8956",
@@ -1001,26 +1022,6 @@
       "publishedAt": "2026-10-27T00:00:00+09:00",
       "fetchedAt": "2026-10-28T14:23:13+09:00",
       "contentHash": "cdde17a619d945be"
-    },
-    {
-      "id": "c84c71f0fb1b5b34",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/20261027_010.html",
-      "category": "streaming",
-      "publishedAt": "2026-10-27T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "f406c990ffa40fa2"
-    },
-    {
-      "id": "15497b77c0d69baf",
-      "companyId": "takarazuka",
-      "title": "（追）サービス一部再開のご案内",
-      "url": "https://kageki.hankyu.co.jp/news/20261023_10.html",
-      "category": "other",
-      "publishedAt": "2026-10-24T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "0db793f367d9cab3"
     },
     {
       "id": "8215f375c8a3d509",
@@ -2199,6 +2200,17 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "34590fd3453416c6",
+      "companyId": "toho",
+      "title": "伝説の石仮面が再び蘇るー。ミュージカル『ジョジョの奇妙な冒険 ファントムブラッド』2027年6・7月、TBS赤坂ACTシアターにて上演決定。",
+      "url": "https://www.tohostage.com/jojo/",
+      "category": "new_work",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_jojo2027.jpg",
+      "contentHash": "8d07c24003c7c8d0",
+      "fetchedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
       "id": "383842644c13922d",
       "companyId": "toho",
       "title": "第3回目を迎える『Songwriters' SHOWCASE』の開催が決定しました。",
@@ -2404,9 +2416,9 @@
       "url": "https://www.tohostage.com/moulinmusical_japan/",
       "category": "new_work",
       "publishedAt": "2026-07-10T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.toho.co.jp/images/f972867d2ad60294abe9dad0bd8095639d06d2875c4e64501a352d236523d417.jpg",
-      "contentHash": "d4b479eccf116ffe",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "d4b479eccf116ffe"
     },
     {
       "id": "27beb62926f3ee05",

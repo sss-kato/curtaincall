@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:52:06+09:00",
+  "generatedAt": "2026-12-06T22:12:33+09:00",
   "articles": [
+    {
+      "id": "231bc8f6732973a9",
+      "companyId": "takarazuka",
+      "title": "交通規制にともなう 宝塚大劇場 西駐車場 12月20日（日）の営業について",
+      "url": "https://kageki.hankyu.co.jp/news/20261206_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-06T00:00:00+09:00",
+      "contentHash": "f458ebdc373a8aa7",
+      "fetchedAt": "2026-12-06T22:12:33+09:00"
+    },
+    {
+      "id": "a879e114bdda7261",
+      "companyId": "takarazuka",
+      "title": "宝塚大劇場各施設の営業体制（月組公演期間）について",
+      "url": "https://kageki.hankyu.co.jp/news/20261206_001.html",
+      "category": "schedule",
+      "publishedAt": "2026-12-06T00:00:00+09:00",
+      "contentHash": "88d94d0934d74b85",
+      "fetchedAt": "2026-12-06T22:12:33+09:00"
+    },
     {
       "id": "683d00377268f468",
       "companyId": "takarazuka",
@@ -1001,26 +1021,6 @@
       "category": "schedule",
       "publishedAt": "2026-10-28T00:00:00+09:00",
       "contentHash": "cdbb5e610ba51f44",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "13bc2f2cda82a862",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞宙組 全国ツアー公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261027_001.html",
-      "category": "schedule",
-      "publishedAt": "2026-10-27T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "fbc4003741755f9d"
-    },
-    {
-      "id": "271828bf22bccc24",
-      "companyId": "takarazuka",
-      "title": "＜カスタマイズCD＞星組配信人気曲追加のお知らせ（キャトルレーヴ東京店）",
-      "url": "https://kageki.hankyu.co.jp/news/20261027_002.html",
-      "category": "streaming",
-      "publishedAt": "2026-10-27T00:00:00+09:00",
-      "contentHash": "4e8ca4f865303a90",
       "fetchedAt": "2026-10-28T14:23:13+09:00"
     },
     {

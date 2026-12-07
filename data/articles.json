@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T22:12:33+09:00",
+  "generatedAt": "2026-12-07T23:59:59+09:00",
   "articles": [
     {
       "id": "231bc8f6732973a9",
@@ -1970,6 +1970,16 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "0d2807f3131a8bf7",
+      "companyId": "horipro",
+      "title": "詩と音楽の光景『エレクトラ』東京公演ご来場のお客様へのご案内",
+      "url": "https://horipro-stage.jp/news/electra2026_information/",
+      "category": "other",
+      "publishedAt": "2026-12-07T16:59:00+09:00",
+      "contentHash": "37833be3f90830e0",
+      "fetchedAt": "2026-12-07T23:59:59+09:00"
+    },
+    {
       "id": "35dd208bf4d5a76e",
       "companyId": "horipro",
       "title": "【先着販売】詩と音楽の光景『エレクトラ』東京公演 舞台見学ツアー",
@@ -2086,8 +2096,8 @@
       "url": "https://horipro-stage.jp/news/heddagabler2027_ticket/",
       "category": "ticket",
       "publishedAt": "2026-10-09T04:59:00+09:00",
-      "contentHash": "391ea97ebf300088",
-      "fetchedAt": "2026-10-09T06:58:35+09:00"
+      "fetchedAt": "2026-10-09T06:58:35+09:00",
+      "contentHash": "391ea97ebf300088"
     },
     {
       "id": "cf7e956b310919b8",
@@ -2198,6 +2208,17 @@
       "publishedAt": "2026-07-15T16:59:00+09:00",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "contentHash": "0831ddf44a688a39"
+    },
+    {
+      "id": "13fb2a9ad9f352d7",
+      "companyId": "toho",
+      "title": "2027年4月 シアタークリエ 音楽劇『春琴抄』上演決定！",
+      "url": "https://www.tohostage.com/shunkinsho/",
+      "category": "new_work",
+      "publishedAt": "2026-12-07T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_shunkinsho2027.jpg",
+      "contentHash": "0465c7db050415f1",
+      "fetchedAt": "2026-12-07T23:59:59+09:00"
     },
     {
       "id": "34590fd3453416c6",

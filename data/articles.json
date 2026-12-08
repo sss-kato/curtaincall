@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T13:13:32+09:00",
+  "generatedAt": "2026-12-09T01:30:24+09:00",
   "articles": [
+    {
+      "id": "518c49386e569fd8",
+      "companyId": "takarazuka",
+      "title": "＜その他の配役決定＞宙組 宝塚大劇場／東京宝塚劇場公演『The London Way』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "163f8bbaafe4b031",
+      "fetchedAt": "2026-11-07T16:00:03+09:00",
+      "updatedAt": "2026-12-09T01:30:24+09:00"
+    },
     {
       "id": "da6e3d3010016271",
       "companyId": "takarazuka",
@@ -12,6 +23,16 @@
       "contentHash": "2b4150410e9d38db",
       "fetchedAt": "2026-11-01T11:04:46+09:00",
       "updatedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "aea5e0f4882f1b6b",
+      "companyId": "takarazuka",
+      "title": "宙組 退団者のお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261208_002.html",
+      "category": "person",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "aa1b00efcd14660b",
+      "fetchedAt": "2026-12-09T01:30:24+09:00"
     },
     {
       "id": "689051218fea6b28",
@@ -52,6 +73,16 @@
       "publishedAt": "2026-12-08T00:00:00+09:00",
       "contentHash": "b55188eff7c76a93",
       "fetchedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "68e6f5b0040724ce",
+      "companyId": "takarazuka",
+      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
+      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "f406c990ffa40fa2",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "231bc8f6732973a9",
@@ -216,16 +247,6 @@
       "publishedAt": "2026-12-01T00:00:00+09:00",
       "fetchedAt": "2026-12-01T19:39:13+09:00",
       "contentHash": "f4c86768d7df206e"
-    },
-    {
-      "id": "68e6f5b0040724ce",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "f406c990ffa40fa2",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "bab8975ed21ae9ea",
@@ -760,16 +781,6 @@
       "fetchedAt": "2026-11-08T11:17:21+09:00"
     },
     {
-      "id": "518c49386e569fd8",
-      "companyId": "takarazuka",
-      "title": "＜一部の配役決定＞宙組 宝塚大劇場／東京宝塚劇場公演『The London Way』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-11-07T00:00:00+09:00",
-      "fetchedAt": "2026-11-07T16:00:03+09:00",
-      "contentHash": "2fbf550933711fac"
-    },
-    {
       "id": "725efcd294cbc4cf",
       "companyId": "takarazuka",
       "title": "（追）「TAKARAZUKA Christmas Festa －心きらめく冬の祝祭－」の開催について",
@@ -1013,15 +1024,15 @@
       "updatedAt": "2026-10-28T14:23:13+09:00"
     },
     {
-      "id": "57ac457577bcfeaf",
-      "companyId": "takarazuka",
-      "title": "（追）外部出演 タイ・バンコクで最大の訪日観光PRイベント「Visit Japan FIT Fair＃18」",
-      "url": "https://kageki.hankyu.co.jp/news/20260901_005.html",
+      "id": "8600ca2496c5171c",
+      "companyId": "shiki",
+      "title": "『王様の耳はロバの耳』第50回 日産労連クリスマスチャリティー公演が始まりました",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038140.html",
       "category": "other",
-      "publishedAt": "2026-10-22T00:00:00+09:00",
-      "contentHash": "30e48cb9e83108f4",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "updatedAt": "2026-10-28T14:23:13+09:00"
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/1202_roba_00-thumb-500x373-41894.jpg",
+      "contentHash": "bf5f2add42fd564b",
+      "fetchedAt": "2026-12-09T01:30:24+09:00"
     },
     {
       "id": "dab2bea7724d80e4",
@@ -1129,9 +1140,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038091.html",
       "category": "ticket",
       "publishedAt": "2026-11-27T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2023/04/elcos_mtthmn-thumb-500x373-33427.jpg",
-      "contentHash": "98434694ae580796",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "98434694ae580796"
     },
     {
       "id": "70a9f3762f0a3763",
@@ -2210,6 +2221,17 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "3e7711b07ad2e1e0",
+      "companyId": "toho",
+      "title": "2028年秋『野田秀樹のから騒ぎ』上演決定！アンサンブルキャストオーディション実施！",
+      "url": "https://www.tohostage.com/karasawagi/",
+      "category": "new_work",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_karasawagi2028.jpg",
+      "contentHash": "7b121c50672cd601",
+      "fetchedAt": "2026-12-09T01:30:24+09:00"
+    },
+    {
       "id": "13fb2a9ad9f352d7",
       "companyId": "toho",
       "title": "2027年4月 シアタークリエ 音楽劇『春琴抄』上演決定！",
@@ -2404,9 +2426,9 @@
       "url": "https://www.tohostage.com/ragtime/",
       "category": "new_work",
       "publishedAt": "2026-08-14T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.toho.co.jp/images/41a873cc60e060a1642f6dccbb048a69ca408daa35f3a475285595114d73b9a1.jpg",
-      "contentHash": "dfc38ca85e57cdfd",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "dfc38ca85e57cdfd"
     },
     {
       "id": "582f5307fc1d03a3",

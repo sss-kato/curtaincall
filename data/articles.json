@@ -1,7 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:59:59+09:00",
+  "generatedAt": "2026-12-08T13:13:32+09:00",
   "articles": [
+    {
+      "id": "da6e3d3010016271",
+      "companyId": "takarazuka",
+      "title": "（再）ステージスタジオ「はたちのお祝いキャンペーン2027」",
+      "url": "https://kageki.hankyu.co.jp/news/20261101_005.html",
+      "category": "other",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "2b4150410e9d38db",
+      "fetchedAt": "2026-11-01T11:04:46+09:00",
+      "updatedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "689051218fea6b28",
+      "companyId": "takarazuka",
+      "title": "＜公演時間＞月組 宝塚大劇場公演",
+      "url": "https://kageki.hankyu.co.jp/news/20261208_007.html",
+      "category": "schedule",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "26eba6a7b9f78e06",
+      "fetchedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "7e6b5b648cc69615",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「第3抽選方式」＞宙組 宝塚大劇場公演『The London Way』『Ivresse Vague』",
+      "url": "https://kageki.hankyu.co.jp/news/20261208_005.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "caeb75a04d8741c0",
+      "fetchedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "92bd6ce1e4ba408c",
+      "companyId": "takarazuka",
+      "title": "＜宝塚歌劇共通ID＋ チケット先行販売＞月組 東京宝塚劇場公演『天穹のアルテミス』『Belle Époque』",
+      "url": "https://kageki.hankyu.co.jp/news/20261208_004.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "abdd2c96129de458",
+      "fetchedAt": "2026-12-08T13:13:32+09:00"
+    },
+    {
+      "id": "b670cb358027499b",
+      "companyId": "takarazuka",
+      "title": "＜一部の配役決定＞星組 東京建物 Brillia HALL／梅田芸術劇場シアター・ドラマシティ公演『I am Heathcliff』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "contentHash": "b55188eff7c76a93",
+      "fetchedAt": "2026-12-08T13:13:32+09:00"
+    },
     {
       "id": "231bc8f6732973a9",
       "companyId": "takarazuka",
@@ -163,8 +214,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261201_004.html",
       "category": "ticket",
       "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "f4c86768d7df206e",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
+      "contentHash": "f4c86768d7df206e"
     },
     {
       "id": "68e6f5b0040724ce",
@@ -870,16 +921,6 @@
       "fetchedAt": "2026-11-01T11:04:46+09:00"
     },
     {
-      "id": "da6e3d3010016271",
-      "companyId": "takarazuka",
-      "title": "ステージスタジオ「はたちのお祝いキャンペーン2027」",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_005.html",
-      "category": "other",
-      "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "70ea58af8cc9134c",
-      "fetchedAt": "2026-11-01T11:04:46+09:00"
-    },
-    {
       "id": "b223bf3dc3932cf3",
       "companyId": "takarazuka",
       "title": "鳳月杏メモリアルブック「GLOW」発売のご案内",
@@ -983,45 +1024,15 @@
       "updatedAt": "2026-10-28T14:23:13+09:00"
     },
     {
-      "id": "e3cfe4a9ad14b621",
-      "companyId": "takarazuka",
-      "title": "（追）新サービス！宝塚歌劇デジタルカードコレクション「My Gallery（マイ ギャラリー）」",
-      "url": "https://kageki.hankyu.co.jp/news/20260915_002.html",
+      "id": "dab2bea7724d80e4",
+      "companyId": "shiki",
+      "title": "『オペラ座の怪人』名古屋公演 公演グッズのご紹介",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/037818.html",
       "category": "other",
-      "publishedAt": "2026-10-23T00:00:00+09:00",
-      "contentHash": "e3335ff6f99881b2",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "updatedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "f1dd89b562ee8184",
-      "companyId": "takarazuka",
-      "title": "公演ラインアップ【日本青年館ホール公演／梅田芸術劇場シアター・ドラマシティ公演】＜2027年4月・花組『にぎたつの海に月出づ』＞",
-      "url": "https://kageki.hankyu.co.jp/news/20261028_004.html",
-      "category": "new_work",
-      "publishedAt": "2026-10-28T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T21:38:55+09:00",
-      "contentHash": "ec6b6c49a81e0124"
-    },
-    {
-      "id": "05a7d71049399354",
-      "companyId": "takarazuka",
-      "title": "東京宝塚劇場チケットカウンターの営業について",
-      "url": "https://kageki.hankyu.co.jp/news/20261028_003.html",
-      "category": "ticket",
-      "publishedAt": "2026-10-28T00:00:00+09:00",
-      "contentHash": "80b3478fe28b9c8e",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
-    },
-    {
-      "id": "e40098e7b9cb1693",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞星組 東京宝塚劇場公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261028_002.html",
-      "category": "schedule",
-      "publishedAt": "2026-10-28T00:00:00+09:00",
-      "contentHash": "cdbb5e610ba51f44",
-      "fetchedAt": "2026-10-28T14:23:13+09:00"
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
+      "contentHash": "4922c3472e321472",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
       "id": "8215f375c8a3d509",
@@ -1129,9 +1140,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038079.html",
       "category": "ticket",
       "publishedAt": "2026-11-27T00:00:00+09:00",
+      "fetchedAt": "2026-11-28T03:04:55+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/09ce5ab2e3d25cb0f135ae6a502d0fff8f65049e-thumb-500x373-40451.jpg",
-      "contentHash": "47e939fa59af1da9",
-      "fetchedAt": "2026-11-28T03:04:55+09:00"
+      "contentHash": "47e939fa59af1da9"
     },
     {
       "id": "12594d472d15b935",
@@ -1242,17 +1253,6 @@
       "fetchedAt": "2026-10-16T14:43:46+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/01/BTTF_news_thmn-thumb-500x373-35153.jpg",
       "contentHash": "a7b7cf27ef9a7a62"
-    },
-    {
-      "id": "dab2bea7724d80e4",
-      "companyId": "shiki",
-      "title": "『オペラ座の怪人』名古屋公演 公演グッズのご紹介",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/037818.html",
-      "category": "other",
-      "publishedAt": "2026-10-16T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
-      "contentHash": "4922c3472e321472"
     },
     {
       "id": "639530587e1e92f4",

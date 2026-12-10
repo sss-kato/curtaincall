@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T01:21:40+09:00",
+  "generatedAt": "2026-12-10T15:44:10+09:00",
   "articles": [
     {
       "id": "518c49386e569fd8",
@@ -1980,6 +1980,16 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "f62d9e9c541a7c8b",
+      "companyId": "horipro",
+      "title": "HUB×詩と音楽の光景『エレクトラ』スペシャルタイアップ決定！期間限定で作品をイメージしたカクテル2種が登場！",
+      "url": "https://horipro-stage.jp/news/electra20261210/",
+      "category": "other",
+      "publishedAt": "2026-12-10T11:29:31+09:00",
+      "contentHash": "b414640540ee2f9a",
+      "fetchedAt": "2026-12-10T15:44:10+09:00"
+    },
+    {
       "id": "0d2807f3131a8bf7",
       "companyId": "horipro",
       "title": "詩と音楽の光景『エレクトラ』東京公演ご来場のお客様へのご案内",
@@ -2096,8 +2106,8 @@
       "url": "https://horipro-stage.jp/news/kingarthur2027_ticket/",
       "category": "ticket",
       "publishedAt": "2026-10-13T16:59:00+09:00",
-      "contentHash": "ab1dfcc7965bec39",
-      "fetchedAt": "2026-10-14T00:51:18+09:00"
+      "fetchedAt": "2026-10-14T00:51:18+09:00",
+      "contentHash": "ab1dfcc7965bec39"
     },
     {
       "id": "52d7ef6c59402c1b",

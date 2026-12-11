@@ -1,7 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T15:44:10+09:00",
+  "generatedAt": "2026-12-11T23:50:37+09:00",
   "articles": [
+    {
+      "id": "2830bc5353738c81",
+      "companyId": "takarazuka",
+      "title": "宝塚大劇場オリジナル「エコバッグ チェック柄」「スクエアポーチ チェック柄」の販売について",
+      "url": "https://kageki.hankyu.co.jp/news/20261211_003.html",
+      "category": "other",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "c7093b53c5394d02",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "4b6c900c2716608b",
+      "companyId": "takarazuka",
+      "title": "＜Special Blu-ray BOX発売のご案内＞「Special Blu-ray BOX JUN ASAMI」",
+      "url": "https://www.tca-pictures.net/shop/press/261211_jun_asami.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "12d393c90c7b92fc",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "64e5c54eae6e6be2",
+      "companyId": "takarazuka",
+      "title": "（宝塚友の会会員様対象）宝塚歌劇カスタマープログラムWチャンスについて",
+      "url": "https://kageki.hankyu.co.jp/news/20261211_005.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "52b5b6cfc120de95",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "ad5ca6ad91987f71",
+      "companyId": "takarazuka",
+      "title": "宝塚大劇場内「レビューショップ」「劇場売店」期間限定商品の販売について",
+      "url": "https://kageki.hankyu.co.jp/news/20261211_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "50368c0464c4d799",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "db0ee3d1ab63e10d",
+      "companyId": "takarazuka",
+      "title": "宝塚大劇場レストラン 月組公演特別メニューについて",
+      "url": "https://kageki.hankyu.co.jp/news/20261211_001.html",
+      "category": "other",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "fec4698b8d35872a",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "07b81ac8c5dc8a32",
+      "companyId": "takarazuka",
+      "title": "（追）＜ライブ中継・ライブ配信＞星組公演『RRR × TAKA”R”AZUKA ～√Rama～』",
+      "url": "https://kageki.hankyu.co.jp/news/20260801_005.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "6b916718c732d365",
+      "fetchedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "ed19e8acf7bdf7f8",
+      "companyId": "takarazuka",
+      "title": "（追）＜ライブ中継・ライブ配信＞花組公演『エリザベート－愛と死の輪舞－』",
+      "url": "https://kageki.hankyu.co.jp/news/20260919_003.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "contentHash": "4e15daebc74ed307",
+      "fetchedAt": "2026-11-15T01:32:06+09:00"
+    },
     {
       "id": "518c49386e569fd8",
       "companyId": "takarazuka",
@@ -177,24 +247,14 @@
       "fetchedAt": "2026-12-05T01:52:06+09:00"
     },
     {
-      "id": "07b81ac8c5dc8a32",
-      "companyId": "takarazuka",
-      "title": "（追）＜ライブ中継・ライブ配信＞星組公演『RRR × TAKA”R”AZUKA ～√Rama～』",
-      "url": "https://kageki.hankyu.co.jp/news/20260801_005.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-04T00:00:00+09:00",
-      "contentHash": "6b916718c732d365",
-      "fetchedAt": "2026-12-04T16:45:01+09:00"
-    },
-    {
       "id": "56374204b59baccc",
       "companyId": "takarazuka",
       "title": "＜一部の配役決定＞星組 東京国際フォーラム ホールC／梅田芸術劇場メインホール公演『大奥』",
       "url": "https://kageki.hankyu.co.jp/revue/2027/ooku/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-04T00:00:00+09:00",
-      "contentHash": "5f4ca0a56450760c",
-      "fetchedAt": "2026-12-04T16:45:01+09:00"
+      "fetchedAt": "2026-12-04T16:45:01+09:00",
+      "contentHash": "5f4ca0a56450760c"
     },
     {
       "id": "14a8d8c0a174a01f",
@@ -213,8 +273,8 @@
       "url": "https://kageki.hankyu.co.jp/revue/2027/kageronogotoku/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-03T00:00:00+09:00",
-      "contentHash": "a3862e1f0b138e0e",
-      "fetchedAt": "2026-12-03T20:16:17+09:00"
+      "fetchedAt": "2026-12-03T20:16:17+09:00",
+      "contentHash": "a3862e1f0b138e0e"
     },
     {
       "id": "21a8123111f37afd",
@@ -263,8 +323,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261119_006.html",
       "category": "other",
       "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "7a9a8865007904f2",
       "fetchedAt": "2026-11-19T12:09:15+09:00",
+      "contentHash": "7a9a8865007904f2",
       "updatedAt": "2026-12-01T19:39:13+09:00"
     },
     {
@@ -421,16 +481,6 @@
       "contentHash": "30f3a7026e44beef",
       "fetchedAt": "2026-11-21T18:35:14+09:00",
       "updatedAt": "2026-11-22T20:01:57+09:00"
-    },
-    {
-      "id": "ed19e8acf7bdf7f8",
-      "companyId": "takarazuka",
-      "title": "（追）＜ライブ中継・ライブ配信＞花組公演『エリザベート－愛と死の輪舞－』",
-      "url": "https://kageki.hankyu.co.jp/news/20260919_003.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-21T00:00:00+09:00",
-      "contentHash": "4e15daebc74ed307",
-      "fetchedAt": "2026-11-15T01:32:06+09:00"
     },
     {
       "id": "cdaf7456f22f36c2",
@@ -972,55 +1022,15 @@
       "fetchedAt": "2026-11-01T11:04:46+09:00"
     },
     {
-      "id": "b223bf3dc3932cf3",
-      "companyId": "takarazuka",
-      "title": "鳳月杏メモリアルブック「GLOW」発売のご案内",
-      "url": "https://kageki.hankyu.co.jp/news/20261031_002.html",
-      "category": "other",
-      "publishedAt": "2026-10-31T00:00:00+09:00",
-      "contentHash": "79767d3cdce7c7c3",
-      "fetchedAt": "2026-10-31T22:33:23+09:00"
-    },
-    {
-      "id": "590f15c3f87477b9",
-      "companyId": "takarazuka",
-      "title": "（追）＜一般前売＞宙組 全国ツアー 福岡サンパレス ホテル＆ホール公演『再会－風が残した君の名前－』『Diamond IMPULSE』",
-      "url": "https://kageki.hankyu.co.jp/news/20261003_002.html",
+      "id": "a17e3b885c255ab2",
+      "companyId": "shiki",
+      "title": "『ノートルダムの鐘』横浜公演 明日12日（土）「四季の会」会員先行予約開始！",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038170.html",
       "category": "ticket",
-      "publishedAt": "2026-11-13T00:00:00+09:00",
-      "fetchedAt": "2026-10-03T21:26:58+09:00",
-      "contentHash": "7baffe139d32a99c",
-      "updatedAt": "2026-10-30T17:29:18+09:00"
-    },
-    {
-      "id": "ee7be768696ae9ce",
-      "companyId": "takarazuka",
-      "title": "東京宝塚劇場 星組公演特別メニューについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261030_002.html",
-      "category": "other",
-      "publishedAt": "2026-10-30T00:00:00+09:00",
-      "contentHash": "3d21f72e246214fb",
-      "fetchedAt": "2026-12-10T01:21:40+09:00"
-    },
-    {
-      "id": "472ea94732ddcc9f",
-      "companyId": "takarazuka",
-      "title": "公演ラインアップ【宝塚大劇場／東京宝塚劇場公演】＜2027年6月～10月・花組『わたしの幸せな結婚』『MANHATTAN FOLLIES』＞",
-      "url": "https://kageki.hankyu.co.jp/news/20261030_005.html",
-      "category": "new_work",
-      "publishedAt": "2026-10-30T00:00:00+09:00",
-      "fetchedAt": "2026-10-30T17:29:18+09:00",
-      "contentHash": "d3b5551c919b92aa"
-    },
-    {
-      "id": "6c05c3529272ad1f",
-      "companyId": "takarazuka",
-      "title": "（追）星組 宝塚大劇場／東京宝塚劇場公演 休演者のお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20260823_002.html",
-      "category": "other",
-      "publishedAt": "2026-10-30T00:00:00+09:00",
-      "contentHash": "d178baa371a0e6d7",
-      "fetchedAt": "2026-10-30T17:29:18+09:00"
+      "publishedAt": "2026-12-11T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/09ce5ab2e3d25cb0f135ae6a502d0fff8f65049e-thumb-500x373-40451.jpg",
+      "contentHash": "5948d102ea674abd",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
     },
     {
       "id": "8600ca2496c5171c",
@@ -1117,9 +1127,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/036752.html",
       "category": "other",
       "publishedAt": "2026-11-30T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "b5819ec5b6d4c625",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "b5819ec5b6d4c625"
     },
     {
       "id": "f759d128bcc66e5f",
@@ -1980,6 +1990,27 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "454e757571d6e15f",
+      "companyId": "horipro",
+      "title": "サントリーTAG LIVE LABEL×ミュージカル『ジャック•ザ•リッパー』オリジナルラベル缶販売決定！",
+      "url": "https://horipro-stage.jp/news/jacktheripper20261104/",
+      "category": "other",
+      "publishedAt": "2026-11-06T16:59:00+09:00",
+      "contentHash": "eee678eb7c619230",
+      "fetchedAt": "2026-11-06T23:56:16+09:00",
+      "updatedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
+      "id": "06ec199ca7cdb8b1",
+      "companyId": "horipro",
+      "title": "ミュージカル『ジャック・ザ・リッパー』埼玉公演ご来場のお客様へのご案内",
+      "url": "https://horipro-stage.jp/news/jacktheripper2026_information/",
+      "category": "other",
+      "publishedAt": "2026-12-11T19:59:00+09:00",
+      "contentHash": "40e0bf03c1f081aa",
+      "fetchedAt": "2026-12-11T23:50:37+09:00"
+    },
+    {
       "id": "f62d9e9c541a7c8b",
       "companyId": "horipro",
       "title": "HUB×詩と音楽の光景『エレクトラ』スペシャルタイアップ決定！期間限定で作品をイメージしたカクテル2種が登場！",
@@ -2050,16 +2081,6 @@
       "fetchedAt": "2026-11-13T15:28:51+09:00"
     },
     {
-      "id": "454e757571d6e15f",
-      "companyId": "horipro",
-      "title": "【11月9日(月)より全国で発売】サントリーTAG LIVE LABEL×ミュージカル『ジャック・ザ・リッパー』オリジナルラベル缶販売決定！",
-      "url": "https://horipro-stage.jp/news/jacktheripper20261104/",
-      "category": "other",
-      "publishedAt": "2026-11-06T16:59:00+09:00",
-      "contentHash": "32460c3f55e7005a",
-      "fetchedAt": "2026-11-06T23:56:16+09:00"
-    },
-    {
       "id": "83ba1aca670d7117",
       "companyId": "horipro",
       "title": "【重要】ミュージカル『ジャック・ザ・リッパー』出演者変更のお知らせ",
@@ -2096,8 +2117,8 @@
       "url": "https://horipro-stage.jp/news/findingneverland20271016/",
       "category": "new_work",
       "publishedAt": "2026-10-16T12:00:00+09:00",
-      "contentHash": "53c1e4cf2f2acd92",
-      "fetchedAt": "2026-10-16T14:43:46+09:00"
+      "fetchedAt": "2026-10-16T14:43:46+09:00",
+      "contentHash": "53c1e4cf2f2acd92"
     },
     {
       "id": "c0601170f9c0c606",

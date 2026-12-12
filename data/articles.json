@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T16:35:21+09:00",
+  "generatedAt": "2026-12-13T08:57:17+09:00",
   "articles": [
+    {
+      "id": "8fe1d862154970f1",
+      "companyId": "takarazuka",
+      "title": "＜一般前売＞星組 東京国際フォーラム ホールC公演『大奥』",
+      "url": "https://kageki.hankyu.co.jp/news/20261212_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-12T00:00:00+09:00",
+      "contentHash": "8e0fc825c804f126",
+      "fetchedAt": "2026-12-13T08:57:17+09:00"
+    },
     {
       "id": "57106c0d5d3e664c",
       "companyId": "takarazuka",
@@ -992,6 +1002,16 @@
       "contentHash": "f6d6c1fde452ade3"
     },
     {
+      "id": "95783abc93fa1b57",
+      "companyId": "takarazuka",
+      "title": "＜タカラヅカ・スカイ・ステージ＞12月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261101_002.html",
+      "category": "streaming",
+      "publishedAt": "2026-11-01T00:00:00+09:00",
+      "contentHash": "bb13558dfd8185c7",
+      "fetchedAt": "2026-12-13T08:57:17+09:00"
+    },
+    {
       "id": "10416dc19cd0be0d",
       "companyId": "takarazuka",
       "title": "宝塚友の会「ステージトーク in 東京」雪組 無料配信の実施について",
@@ -1000,26 +1020,6 @@
       "publishedAt": "2026-11-01T00:00:00+09:00",
       "fetchedAt": "2026-11-01T18:05:39+09:00",
       "contentHash": "c56209ef0406237d"
-    },
-    {
-      "id": "c4e90481b399562c",
-      "companyId": "takarazuka",
-      "title": "＜動画配信サービス タカラヅカ・オン・デマンド＞11月1日配信開始のラインアップ（Jubilee（'25年花組・東京・千秋楽）他）",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_003.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-01T00:00:00+09:00",
-      "fetchedAt": "2026-11-01T18:05:39+09:00",
-      "contentHash": "ba9080fbfcb9fe30"
-    },
-    {
-      "id": "cde5198d3832ba23",
-      "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞『エリザベート－愛と死の輪舞－』20作品 12ヵ月連続放送！12月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_004.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "2b16c4b445d877dc",
-      "fetchedAt": "2026-11-01T18:05:39+09:00"
     },
     {
       "id": "40887421f896e66e",

@@ -1,16 +1,38 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T08:57:17+09:00",
+  "generatedAt": "2026-12-13T22:07:17+09:00",
   "articles": [
     {
       "id": "8fe1d862154970f1",
       "companyId": "takarazuka",
-      "title": "＜一般前売＞星組 東京国際フォーラム ホールC公演『大奥』",
+      "title": "（追）＜一般前売＞星組 東京国際フォーラム ホールC公演『大奥』",
       "url": "https://kageki.hankyu.co.jp/news/20261212_001.html",
       "category": "ticket",
-      "publishedAt": "2026-12-12T00:00:00+09:00",
-      "contentHash": "8e0fc825c804f126",
-      "fetchedAt": "2026-12-13T08:57:17+09:00"
+      "publishedAt": "2026-12-13T00:00:00+09:00",
+      "contentHash": "d55feece1c7aea40",
+      "fetchedAt": "2026-12-13T08:57:17+09:00",
+      "updatedAt": "2026-12-13T22:07:17+09:00"
+    },
+    {
+      "id": "f6f631348dbe9dad",
+      "companyId": "takarazuka",
+      "title": "（再）宝塚大劇場「バレンタインスペシャル supported by 明治」について",
+      "url": "https://kageki.hankyu.co.jp/news/20261120_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-13T00:00:00+09:00",
+      "contentHash": "44cbafb522512b2d",
+      "fetchedAt": "2026-11-20T20:17:00+09:00",
+      "updatedAt": "2026-12-13T22:07:17+09:00"
+    },
+    {
+      "id": "6a5ecc704c70ff0f",
+      "companyId": "takarazuka",
+      "title": "宝塚友の会「ステージトーク in 東京」星組 無料配信の実施について",
+      "url": "https://kageki.hankyu.co.jp/news/20261213_002.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-13T00:00:00+09:00",
+      "contentHash": "63ad4812714ea2c7",
+      "fetchedAt": "2026-12-13T22:07:17+09:00"
     },
     {
       "id": "57106c0d5d3e664c",
@@ -524,16 +546,6 @@
       "fetchedAt": "2026-11-20T20:17:00+09:00"
     },
     {
-      "id": "f6f631348dbe9dad",
-      "companyId": "takarazuka",
-      "title": "宝塚大劇場「バレンタインスペシャル supported by 明治」について",
-      "url": "https://kageki.hankyu.co.jp/news/20261120_002.html",
-      "category": "other",
-      "publishedAt": "2026-11-20T00:00:00+09:00",
-      "contentHash": "27ff7249b98821da",
-      "fetchedAt": "2026-11-20T20:17:00+09:00"
-    },
-    {
       "id": "23f6293754d284d6",
       "companyId": "takarazuka",
       "title": "＜主な配役決定（新人公演）＞月組 宝塚大劇場／東京宝塚劇場公演『天穹のアルテミス』新人公演",
@@ -613,8 +625,8 @@
       "url": "https://shop.tca-pictures.net/shop/t/t1796/",
       "category": "other",
       "publishedAt": "2026-11-18T00:00:00+09:00",
-      "contentHash": "ee739c110f8b4e88",
-      "fetchedAt": "2026-11-18T21:55:44+09:00"
+      "fetchedAt": "2026-11-18T21:55:44+09:00",
+      "contentHash": "ee739c110f8b4e88"
     },
     {
       "id": "1348f3e66476fa1b",
@@ -1002,24 +1014,14 @@
       "contentHash": "f6d6c1fde452ade3"
     },
     {
-      "id": "95783abc93fa1b57",
+      "id": "cde5198d3832ba23",
       "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞12月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_002.html",
+      "title": "＜タカラヅカ・スカイ・ステージ＞『エリザベート－愛と死の輪舞－』20作品 12ヵ月連続放送！12月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261101_004.html",
       "category": "streaming",
       "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "bb13558dfd8185c7",
-      "fetchedAt": "2026-12-13T08:57:17+09:00"
-    },
-    {
-      "id": "10416dc19cd0be0d",
-      "companyId": "takarazuka",
-      "title": "宝塚友の会「ステージトーク in 東京」雪組 無料配信の実施について",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_001.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-01T00:00:00+09:00",
-      "fetchedAt": "2026-11-01T18:05:39+09:00",
-      "contentHash": "c56209ef0406237d"
+      "contentHash": "2b16c4b445d877dc",
+      "fetchedAt": "2026-12-13T22:07:17+09:00"
     },
     {
       "id": "40887421f896e66e",

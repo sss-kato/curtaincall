@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:07:17+09:00",
+  "generatedAt": "2026-12-14T13:21:18+09:00",
   "articles": [
     {
       "id": "8fe1d862154970f1",
@@ -1014,14 +1014,14 @@
       "contentHash": "f6d6c1fde452ade3"
     },
     {
-      "id": "cde5198d3832ba23",
+      "id": "95783abc93fa1b57",
       "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞『エリザベート－愛と死の輪舞－』20作品 12ヵ月連続放送！12月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_004.html",
+      "title": "＜タカラヅカ・スカイ・ステージ＞12月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261101_002.html",
       "category": "streaming",
       "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "2b16c4b445d877dc",
-      "fetchedAt": "2026-12-13T22:07:17+09:00"
+      "contentHash": "bb13558dfd8185c7",
+      "fetchedAt": "2026-12-14T13:21:18+09:00"
     },
     {
       "id": "40887421f896e66e",
@@ -2014,6 +2014,16 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "3f5395fc89f3f286",
+      "companyId": "horipro",
+      "title": "舞台『Mr.&Mrs.Smizu スミズ夫妻』チケット販売詳細",
+      "url": "https://horipro-stage.jp/news/smizu2027_ticket/",
+      "category": "ticket",
+      "publishedAt": "2026-12-14T04:59:00+09:00",
+      "contentHash": "43f5b6643698d8a4",
+      "fetchedAt": "2026-12-14T13:21:18+09:00"
+    },
+    {
       "id": "454e757571d6e15f",
       "companyId": "horipro",
       "title": "サントリーTAG LIVE LABEL×ミュージカル『ジャック•ザ•リッパー』オリジナルラベル缶販売決定！",
@@ -2121,8 +2131,8 @@
       "url": "https://horipro-stage.jp/news/info_20261029/",
       "category": "other",
       "publishedAt": "2026-10-29T15:12:25+09:00",
-      "contentHash": "7bf490b0d13dbe07",
-      "fetchedAt": "2026-10-29T18:46:31+09:00"
+      "fetchedAt": "2026-10-29T18:46:31+09:00",
+      "contentHash": "7bf490b0d13dbe07"
     },
     {
       "id": "367e4ac3541b385b",

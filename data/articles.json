@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T13:21:18+09:00",
+  "generatedAt": "2026-12-15T07:15:47+09:00",
   "articles": [
     {
       "id": "8fe1d862154970f1",
@@ -101,8 +101,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20260801_005.html",
       "category": "streaming",
       "publishedAt": "2026-12-11T00:00:00+09:00",
-      "contentHash": "6b916718c732d365",
-      "fetchedAt": "2026-12-04T16:45:01+09:00"
+      "fetchedAt": "2026-12-04T16:45:01+09:00",
+      "contentHash": "6b916718c732d365"
     },
     {
       "id": "ed19e8acf7bdf7f8",
@@ -1014,14 +1014,14 @@
       "contentHash": "f6d6c1fde452ade3"
     },
     {
-      "id": "95783abc93fa1b57",
+      "id": "cde5198d3832ba23",
       "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞12月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_002.html",
+      "title": "＜タカラヅカ・スカイ・ステージ＞『エリザベート－愛と死の輪舞－』20作品 12ヵ月連続放送！12月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261101_004.html",
       "category": "streaming",
       "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "bb13558dfd8185c7",
-      "fetchedAt": "2026-12-14T13:21:18+09:00"
+      "contentHash": "2b16c4b445d877dc",
+      "fetchedAt": "2026-12-15T07:15:47+09:00"
     },
     {
       "id": "40887421f896e66e",

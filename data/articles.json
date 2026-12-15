@@ -1,7 +1,99 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:15:47+09:00",
+  "generatedAt": "2026-12-16T01:38:56+09:00",
   "articles": [
+    {
+      "id": "f464551bd319cce7",
+      "companyId": "takarazuka",
+      "title": "（追）＜動画配信サービス タカラヅカ・オン・デマンド＞12月15日配信開始のラインアップ（花の業平（'25年月組・全国）RRR × TAKA\"R\"AZUKA ～√Bheem～（'24年星組・宝塚・千秋楽）他）",
+      "url": "https://kageki.hankyu.co.jp/news/vod_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "c09020d841cbf197",
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
+      "updatedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "8b413a3371ce17b5",
+      "companyId": "takarazuka",
+      "title": "（追）宝塚大劇場・東京宝塚劇場における鑑賞サポートタブレット（自動表示版）の 無料貸し出し試験提供について",
+      "url": "https://kageki.hankyu.co.jp/news/20261108_001.html",
+      "category": "other",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "59c7b36fd41c555c",
+      "fetchedAt": "2026-11-08T11:17:21+09:00",
+      "updatedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "222744cf0b7a4724",
+      "companyId": "takarazuka",
+      "title": "宙組 宝塚大劇場公演「特典付きチケット」の販売",
+      "url": "https://kageki.hankyu.co.jp/news/20261215_004.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "cb2050cb6ef5b195",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "279b201e3e0b3b51",
+      "companyId": "takarazuka",
+      "title": "Le CINQ（ル・サンク）vol.259『天穹のアルテミス』『Belle Époque』発売のご案内",
+      "url": "https://kageki.hankyu.co.jp/news/20261215_003.html",
+      "category": "other",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "d1b69b075bfe60d1",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "4584c73933f90f96",
+      "companyId": "takarazuka",
+      "title": "＜TAKARAZUKA REVUE MUSIC＞12月配信のお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/revuemusic_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "18f96bf22f84fc34",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "8e380ac58193e774",
+      "companyId": "takarazuka",
+      "title": "公演ラインアップ【宝塚大劇場／東京宝塚劇場公演】＜2027年8月～11月・月組『泣くな道真－大宰府の詩－』『Ma Célébration!』＞",
+      "url": "https://kageki.hankyu.co.jp/news/20261215_009.html",
+      "category": "new_work",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "219dfd5a2582812d",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "cd881ac38ac83298",
+      "companyId": "takarazuka",
+      "title": "＜カスタマイズCD＞花組主題歌・配信人気曲追加のお知らせ（キャトルレーヴ東京店）",
+      "url": "https://kageki.hankyu.co.jp/news/20261215_005.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "6cde1b21a48caf97",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "fbf86d989dd3b0af",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「第3抽選方式」＞月組 東京宝塚劇場公演『天穹のアルテミス』『Belle Époque』",
+      "url": "https://kageki.hankyu.co.jp/news/20261215_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "07b5acd5a637d7fb",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "977b955a8bf893e4",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
+      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
+      "category": "other",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
+      "contentHash": "9dcf079458bbf67e",
+      "fetchedAt": "2026-11-25T21:33:58+09:00"
+    },
     {
       "id": "8fe1d862154970f1",
       "companyId": "takarazuka",
@@ -121,8 +213,8 @@
       "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-08T00:00:00+09:00",
-      "contentHash": "163f8bbaafe4b031",
       "fetchedAt": "2026-11-07T16:00:03+09:00",
+      "contentHash": "163f8bbaafe4b031",
       "updatedAt": "2026-12-09T01:30:24+09:00"
     },
     {
@@ -203,8 +295,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261208_005.html",
       "category": "ticket",
       "publishedAt": "2026-12-08T00:00:00+09:00",
-      "contentHash": "caeb75a04d8741c0",
-      "fetchedAt": "2026-12-08T13:13:32+09:00"
+      "fetchedAt": "2026-12-08T13:13:32+09:00",
+      "contentHash": "caeb75a04d8741c0"
     },
     {
       "id": "92bd6ce1e4ba408c",
@@ -223,8 +315,8 @@
       "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-08T00:00:00+09:00",
-      "contentHash": "b55188eff7c76a93",
-      "fetchedAt": "2026-12-08T13:13:32+09:00"
+      "fetchedAt": "2026-12-08T13:13:32+09:00",
+      "contentHash": "b55188eff7c76a93"
     },
     {
       "id": "68e6f5b0040724ce",
@@ -401,16 +493,6 @@
       "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
-      "id": "f464551bd319cce7",
-      "companyId": "takarazuka",
-      "title": "＜動画配信サービス タカラヅカ・オン・デマンド＞12月1日配信開始のラインアップ（花の業平（'25年月組・全国）他）",
-      "url": "https://kageki.hankyu.co.jp/news/vod_monthlineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "2d510ae902085603",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
-    },
-    {
       "id": "f4a48f24485b5404",
       "companyId": "takarazuka",
       "title": "＜宝塚歌劇共通ID＋ チケット先行販売＞宙組 宝塚大劇場公演『The London Way』『Ivresse Vague』",
@@ -419,16 +501,6 @@
       "publishedAt": "2026-12-01T00:00:00+09:00",
       "contentHash": "06086096c3eda75e",
       "fetchedAt": "2026-12-01T19:39:13+09:00"
-    },
-    {
-      "id": "977b955a8bf893e4",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
-      "category": "other",
-      "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "9dcf079458bbf67e",
-      "fetchedAt": "2026-11-25T21:33:58+09:00"
     },
     {
       "id": "f6da9b7476ef2dee",
@@ -468,8 +540,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261113_001.html",
       "category": "streaming",
       "publishedAt": "2026-11-25T00:00:00+09:00",
-      "contentHash": "87ee3afcc2a95dbd",
       "fetchedAt": "2026-11-14T00:17:33+09:00",
+      "contentHash": "87ee3afcc2a95dbd",
       "updatedAt": "2026-11-25T21:33:58+09:00"
     },
     {
@@ -562,7 +634,7 @@
       "title": "（追）月組ミュージック・パフォーマンス",
       "url": "https://kageki.hankyu.co.jp/news/20261023_004.html",
       "category": "other",
-      "publishedAt": "2026-11-19T00:00:00+09:00",
+      "publishedAt": "2026-12-15T00:00:00+09:00",
       "contentHash": "b04a87f7809cb292",
       "fetchedAt": "2026-10-28T14:23:13+09:00",
       "updatedAt": "2026-11-19T12:09:15+09:00"
@@ -893,16 +965,6 @@
       "contentHash": "ee5088547e8256e8"
     },
     {
-      "id": "8b413a3371ce17b5",
-      "companyId": "takarazuka",
-      "title": "宝塚大劇場・東京宝塚劇場における鑑賞サポートタブレット（自動表示版）の 無料貸し出し試験提供について",
-      "url": "https://kageki.hankyu.co.jp/news/20261108_001.html",
-      "category": "other",
-      "publishedAt": "2026-11-08T00:00:00+09:00",
-      "contentHash": "4ba8349c2aaf76e1",
-      "fetchedAt": "2026-11-08T11:17:21+09:00"
-    },
-    {
       "id": "725efcd294cbc4cf",
       "companyId": "takarazuka",
       "title": "（追）「TAKARAZUKA Christmas Festa －心きらめく冬の祝祭－」の開催について",
@@ -962,66 +1024,6 @@
       "publishedAt": "2026-11-05T00:00:00+09:00",
       "contentHash": "b69b3d694d67b993",
       "fetchedAt": "2026-11-05T19:42:01+09:00"
-    },
-    {
-      "id": "0c408450c2db8956",
-      "companyId": "takarazuka",
-      "title": "＜宝塚友の会 チケット先行販売「抽選方式」＞雪組 宝塚バウホール公演『Snowing!!』",
-      "url": "https://kageki.hankyu.co.jp/news/20261104_001.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-04T00:00:00+09:00",
-      "fetchedAt": "2026-11-04T14:59:59+09:00",
-      "contentHash": "13153de6e15ff34b"
-    },
-    {
-      "id": "02988a50cd081076",
-      "companyId": "takarazuka",
-      "title": "花組 宝塚大劇場公演 休演者復帰について",
-      "url": "https://kageki.hankyu.co.jp/news/20261103_004.html",
-      "category": "other",
-      "publishedAt": "2026-11-03T00:00:00+09:00",
-      "fetchedAt": "2026-11-03T18:24:57+09:00",
-      "contentHash": "b2a3eafe57c657a3"
-    },
-    {
-      "id": "035c28e7e793f191",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/20261103_006.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-03T00:00:00+09:00",
-      "fetchedAt": "2026-11-03T18:24:57+09:00",
-      "contentHash": "f406c990ffa40fa2"
-    },
-    {
-      "id": "69007b6219e3c1e6",
-      "companyId": "takarazuka",
-      "title": "＜宝塚友の会 チケット先行販売「第2抽選方式」＞雪組 東京国際フォーラム ホールC公演『Monte-Cristo －le spectacle musical－』",
-      "url": "https://kageki.hankyu.co.jp/news/20261103_002.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-03T00:00:00+09:00",
-      "fetchedAt": "2026-11-03T10:30:51+09:00",
-      "contentHash": "72e586581d12282a"
-    },
-    {
-      "id": "ee6e6b87360c40fd",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇Webチケットサービス システムメンテナンスのご案内",
-      "url": "https://kageki.hankyu.co.jp/news/20261103_001.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-03T00:00:00+09:00",
-      "fetchedAt": "2026-11-03T10:30:51+09:00",
-      "contentHash": "f6d6c1fde452ade3"
-    },
-    {
-      "id": "cde5198d3832ba23",
-      "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞『エリザベート－愛と死の輪舞－』20作品 12ヵ月連続放送！12月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/20261101_004.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-01T00:00:00+09:00",
-      "contentHash": "2b16c4b445d877dc",
-      "fetchedAt": "2026-12-15T07:15:47+09:00"
     },
     {
       "id": "40887421f896e66e",
@@ -2014,6 +2016,26 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "5711d6ade05b6950",
+      "companyId": "horipro",
+      "title": "HUB×ミュージカル『ジャック・ザ・リッパー』スペシャルタイアップ決定！期間限定で作品をイメージしたカクテル2種が登場！",
+      "url": "https://horipro-stage.jp/news/jacktheripper20261211/",
+      "category": "other",
+      "publishedAt": "2026-12-15T14:59:00+09:00",
+      "contentHash": "d23c0470cf4f48c1",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "a31b084a77846889",
+      "companyId": "horipro",
+      "title": "HUB×ミュージカル『ファインディング・ネバーランド』スペシャルタイアップ決定！期間限定で作品をイメージしたカクテル3種が登場！",
+      "url": "https://horipro-stage.jp/news/findingneverland20261215/",
+      "category": "other",
+      "publishedAt": "2026-12-15T14:59:00+09:00",
+      "contentHash": "3081a8a4e2cd6d6b",
+      "fetchedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
       "id": "3f5395fc89f3f286",
       "companyId": "horipro",
       "title": "舞台『Mr.&Mrs.Smizu スミズ夫妻』チケット販売詳細",
@@ -2030,8 +2052,8 @@
       "url": "https://horipro-stage.jp/news/jacktheripper20261104/",
       "category": "other",
       "publishedAt": "2026-11-06T16:59:00+09:00",
-      "contentHash": "eee678eb7c619230",
       "fetchedAt": "2026-11-06T23:56:16+09:00",
+      "contentHash": "eee678eb7c619230",
       "updatedAt": "2026-12-11T23:50:37+09:00"
     },
     {
@@ -2111,8 +2133,8 @@
       "url": "https://horipro-stage.jp/news/thrillme2027_ticket/",
       "category": "ticket",
       "publishedAt": "2026-11-13T11:59:00+09:00",
-      "contentHash": "a0013b2a1b685bdd",
-      "fetchedAt": "2026-11-13T15:28:51+09:00"
+      "fetchedAt": "2026-11-13T15:28:51+09:00",
+      "contentHash": "a0013b2a1b685bdd"
     },
     {
       "id": "83ba1aca670d7117",

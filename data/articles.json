@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:38:56+09:00",
+  "generatedAt": "2026-12-16T16:57:44+09:00",
   "articles": [
     {
       "id": "f464551bd319cce7",
@@ -23,6 +23,46 @@
       "contentHash": "59c7b36fd41c555c",
       "fetchedAt": "2026-11-08T11:17:21+09:00",
       "updatedAt": "2026-12-16T01:38:56+09:00"
+    },
+    {
+      "id": "0b2b34392407beb1",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「抽選方式」＞星組 東京建物 Brillia HALL（豊島区立芸術文化劇場）公演『I am Heathcliff』",
+      "url": "https://kageki.hankyu.co.jp/news/20261216_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "contentHash": "6e2efbec97b561bb",
+      "fetchedAt": "2026-12-16T16:57:44+09:00"
+    },
+    {
+      "id": "221838fa4e1fa31a",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「抽選方式」＞宝塚友の会 会員様限定 特別イベント『ステージトークin東京』花組",
+      "url": "https://kageki.hankyu.co.jp/news/20261216_002.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "contentHash": "f3021cf3cf58017d",
+      "fetchedAt": "2026-12-16T16:57:44+09:00"
+    },
+    {
+      "id": "89966c33bb3e0f77",
+      "companyId": "takarazuka",
+      "title": "＜初日舞台映像＞月組公演『天穹のアルテミス』『Belle Époque』",
+      "url": "https://youtu.be/HG2d5tZqlRs",
+      "category": "other",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "contentHash": "68a74fa2f5d63c28",
+      "fetchedAt": "2026-12-16T16:57:44+09:00"
+    },
+    {
+      "id": "68e6f5b0040724ce",
+      "companyId": "takarazuka",
+      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
+      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "contentHash": "f406c990ffa40fa2",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "222744cf0b7a4724",
@@ -317,16 +357,6 @@
       "publishedAt": "2026-12-08T00:00:00+09:00",
       "fetchedAt": "2026-12-08T13:13:32+09:00",
       "contentHash": "b55188eff7c76a93"
-    },
-    {
-      "id": "68e6f5b0040724ce",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-08T00:00:00+09:00",
-      "contentHash": "f406c990ffa40fa2",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "231bc8f6732973a9",
@@ -818,8 +848,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261115_002.html",
       "category": "ticket",
       "publishedAt": "2026-11-15T00:00:00+09:00",
-      "contentHash": "1f156fcef9a93a5a",
-      "fetchedAt": "2026-11-15T18:10:05+09:00"
+      "fetchedAt": "2026-11-15T18:10:05+09:00",
+      "contentHash": "1f156fcef9a93a5a"
     },
     {
       "id": "67dbd49b1f30981e",
@@ -994,36 +1024,6 @@
       "publishedAt": "2026-11-06T00:00:00+09:00",
       "contentHash": "15bbbdd99c5e3a32",
       "fetchedAt": "2026-11-06T15:20:54+09:00"
-    },
-    {
-      "id": "723a0494642c8d59",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞宙組 梅田芸術劇場シアター・ドラマシティ公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261106_001.html",
-      "category": "schedule",
-      "publishedAt": "2026-11-06T00:00:00+09:00",
-      "fetchedAt": "2026-11-06T15:20:54+09:00",
-      "contentHash": "6af4695f03003cd2"
-    },
-    {
-      "id": "cdc7a8fc030fb96e",
-      "companyId": "takarazuka",
-      "title": "＜カスタマイズCD＞花組主題歌追加のお知らせ（キャトルレーヴ宝塚店）",
-      "url": "https://kageki.hankyu.co.jp/news/20261106_004.html",
-      "category": "other",
-      "publishedAt": "2026-11-06T00:00:00+09:00",
-      "fetchedAt": "2026-11-06T15:20:54+09:00",
-      "contentHash": "eef78e26bf54e233"
-    },
-    {
-      "id": "6ac477cfa7e456ed",
-      "companyId": "takarazuka",
-      "title": "宝塚友の会イベント 宝塚大劇場「2027年 新春鏡開き」について",
-      "url": "https://kageki.hankyu.co.jp/news/20261105_003.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-05T00:00:00+09:00",
-      "contentHash": "b69b3d694d67b993",
-      "fetchedAt": "2026-11-05T19:42:01+09:00"
     },
     {
       "id": "40887421f896e66e",

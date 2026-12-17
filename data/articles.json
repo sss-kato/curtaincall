@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:09:49+09:00",
+  "generatedAt": "2026-12-18T04:39:29+09:00",
   "articles": [
     {
       "id": "4851043e76fde7a1",
@@ -1014,14 +1014,14 @@
       "fetchedAt": "2026-11-11T23:00:32+09:00"
     },
     {
-      "id": "879a855786d30ef5",
+      "id": "ea3704e654200c5b",
       "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/20261110_002.html",
-      "category": "streaming",
+      "title": "＜ブルーレイ予約受付開始のお知らせ＞宙組シアター・ドラマシティ公演『酔いどれ御免！』",
+      "url": "https://shop.tca-pictures.net/shop/g/gTCAB-314/",
+      "category": "ticket",
       "publishedAt": "2026-11-10T00:00:00+09:00",
-      "fetchedAt": "2026-11-10T18:37:40+09:00",
-      "contentHash": "f406c990ffa40fa2"
+      "contentHash": "d21833b36a252d3f",
+      "fetchedAt": "2026-12-18T04:39:29+09:00"
     },
     {
       "id": "e388f676d920aa0d",

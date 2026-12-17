@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:03:29+09:00",
+  "generatedAt": "2026-12-17T23:09:49+09:00",
   "articles": [
+    {
+      "id": "4851043e76fde7a1",
+      "companyId": "takarazuka",
+      "title": "＜宝塚歌劇スケジューラ＞鳳月杏＆天紫珠李 退団メモリアル実施のお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/20261217_008.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
+      "contentHash": "8f21304f47922118",
+      "fetchedAt": "2026-12-17T23:09:49+09:00"
+    },
+    {
+      "id": "63af4973fb8081fe",
+      "companyId": "takarazuka",
+      "title": "緊急システムメンテナンスのご案内",
+      "url": "https://kageki.hankyu.co.jp/news/20261217_10.html",
+      "category": "other",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
+      "contentHash": "89980bbd53a6392b",
+      "fetchedAt": "2026-12-17T23:09:49+09:00"
+    },
     {
       "id": "178ddaf32bd1b6c0",
       "companyId": "takarazuka",
@@ -459,6 +479,16 @@
       "contentHash": "4c81079b7f7de684",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "updatedAt": "2026-12-04T16:45:01+09:00"
+    },
+    {
+      "id": "725efcd294cbc4cf",
+      "companyId": "takarazuka",
+      "title": "（追）「TAKARAZUKA Christmas Festa －心きらめく冬の祝祭－」の開催について",
+      "url": "https://kageki.hankyu.co.jp/news/20261021_10.html",
+      "category": "other",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "contentHash": "1bdc8b0d447508b7",
+      "fetchedAt": "2026-12-17T23:09:49+09:00"
     },
     {
       "id": "2624c8b0d8233946",
@@ -992,36 +1022,6 @@
       "publishedAt": "2026-11-10T00:00:00+09:00",
       "fetchedAt": "2026-11-10T18:37:40+09:00",
       "contentHash": "f406c990ffa40fa2"
-    },
-    {
-      "id": "ea3704e654200c5b",
-      "companyId": "takarazuka",
-      "title": "＜ブルーレイ予約受付開始のお知らせ＞宙組シアター・ドラマシティ公演『酔いどれ御免！』",
-      "url": "https://shop.tca-pictures.net/shop/g/gTCAB-314/",
-      "category": "ticket",
-      "publishedAt": "2026-11-10T00:00:00+09:00",
-      "contentHash": "d21833b36a252d3f",
-      "fetchedAt": "2026-11-10T10:58:11+09:00"
-    },
-    {
-      "id": "759b385208c860e3",
-      "companyId": "takarazuka",
-      "title": "月組 次期トップスター、トップ娘役について",
-      "url": "https://kageki.hankyu.co.jp/news/20261109_003.html",
-      "category": "person",
-      "publishedAt": "2026-11-09T00:00:00+09:00",
-      "contentHash": "05512de8439a50d8",
-      "fetchedAt": "2026-11-09T16:51:11+09:00"
-    },
-    {
-      "id": "7718232592887176",
-      "companyId": "takarazuka",
-      "title": "組替えについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261109_004.html",
-      "category": "person",
-      "publishedAt": "2026-11-09T00:00:00+09:00",
-      "contentHash": "85c75fcd0de3c80e",
-      "fetchedAt": "2026-11-09T16:51:11+09:00"
     },
     {
       "id": "e388f676d920aa0d",
@@ -2025,6 +2025,16 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "d406053a8edbd68c",
+      "companyId": "horipro",
+      "title": "【重要】チケット保険ページへのアクセス障害に関するお知らせ",
+      "url": "https://horipro-stage.jp/special/info_20260604/",
+      "category": "ticket",
+      "publishedAt": "2026-12-17T19:00:42+09:00",
+      "contentHash": "3940fc2a8b91abbb",
+      "fetchedAt": "2026-12-17T23:09:49+09:00"
+    },
+    {
       "id": "87c4a7e7c548f0d6",
       "companyId": "horipro",
       "title": "ミュージカル『ファーストスカイ』チケット販売詳細",
@@ -2132,8 +2142,8 @@
       "url": "https://horipro-stage.jp/news/kisekinohito2027_ticket/",
       "category": "ticket",
       "publishedAt": "2026-12-03T05:59:00+09:00",
-      "contentHash": "b703e0ed2f852129",
-      "fetchedAt": "2026-12-03T20:16:17+09:00"
+      "fetchedAt": "2026-12-03T20:16:17+09:00",
+      "contentHash": "b703e0ed2f852129"
     },
     {
       "id": "474e83f6af747cc2",

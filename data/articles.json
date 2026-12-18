@@ -1,7 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T04:39:29+09:00",
+  "generatedAt": "2026-12-18T14:00:43+09:00",
   "articles": [
+    {
+      "id": "63af4973fb8081fe",
+      "companyId": "takarazuka",
+      "title": "（追）緊急システムメンテナンスのご案内",
+      "url": "https://kageki.hankyu.co.jp/news/20261217_10.html",
+      "category": "other",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "contentHash": "87a6c6aefd0581d8",
+      "fetchedAt": "2026-12-17T23:09:49+09:00",
+      "updatedAt": "2026-12-18T14:00:43+09:00"
+    },
+    {
+      "id": "9b14899c0c410247",
+      "companyId": "takarazuka",
+      "title": "「宝塚GRAPH1月号」発売【ebooksタカラヅカでも同時発売！】",
+      "url": "https://shop.tca-pictures.net/shop/c/cbook/",
+      "category": "other",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "contentHash": "98652566ac6fba2d",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "updatedAt": "2026-12-18T14:00:43+09:00"
+    },
+    {
+      "id": "105bc3e83251fd8a",
+      "companyId": "takarazuka",
+      "title": "東京宝塚劇場 花組公演特別メニューについて",
+      "url": "https://kageki.hankyu.co.jp/news/20261218_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "contentHash": "826ed5931f1955ae",
+      "fetchedAt": "2026-12-18T14:00:43+09:00"
+    },
+    {
+      "id": "7ce426c12112e410",
+      "companyId": "takarazuka",
+      "title": "「2027年宝塚大劇場お正月公演、ロビー・ウエルカム演奏」のご案内",
+      "url": "https://kageki.hankyu.co.jp/news/20261218_003.html",
+      "category": "other",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "contentHash": "eb57af802295e7e6",
+      "fetchedAt": "2026-12-18T14:00:43+09:00"
+    },
+    {
+      "id": "e4a3b8bb26049da9",
+      "companyId": "takarazuka",
+      "title": "（追）瀬央ゆりあ ディナーショー",
+      "url": "https://kageki.hankyu.co.jp/news/20260730_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "contentHash": "ff34692d9b246a1b",
+      "fetchedAt": "2026-10-30T17:29:18+09:00"
+    },
     {
       "id": "4851043e76fde7a1",
       "companyId": "takarazuka",
@@ -10,16 +62,6 @@
       "category": "streaming",
       "publishedAt": "2026-12-17T00:00:00+09:00",
       "contentHash": "8f21304f47922118",
-      "fetchedAt": "2026-12-17T23:09:49+09:00"
-    },
-    {
-      "id": "63af4973fb8081fe",
-      "companyId": "takarazuka",
-      "title": "緊急システムメンテナンスのご案内",
-      "url": "https://kageki.hankyu.co.jp/news/20261217_10.html",
-      "category": "other",
-      "publishedAt": "2026-12-17T00:00:00+09:00",
-      "contentHash": "89980bbd53a6392b",
       "fetchedAt": "2026-12-17T23:09:49+09:00"
     },
     {
@@ -470,17 +512,6 @@
       "updatedAt": "2026-12-04T16:45:01+09:00"
     },
     {
-      "id": "9b14899c0c410247",
-      "companyId": "takarazuka",
-      "title": "「歌劇12月号」発売【ebooksタカラヅカでも同時発売！】",
-      "url": "https://shop.tca-pictures.net/shop/c/cbook/",
-      "category": "other",
-      "publishedAt": "2026-12-04T00:00:00+09:00",
-      "contentHash": "4c81079b7f7de684",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "updatedAt": "2026-12-04T16:45:01+09:00"
-    },
-    {
       "id": "725efcd294cbc4cf",
       "companyId": "takarazuka",
       "title": "（追）「TAKARAZUKA Christmas Festa －心きらめく冬の祝祭－」の開催について",
@@ -841,16 +872,6 @@
       "fetchedAt": "2026-11-18T12:36:02+09:00"
     },
     {
-      "id": "e4a3b8bb26049da9",
-      "companyId": "takarazuka",
-      "title": "（追）瀬央ゆりあ ディナーショー",
-      "url": "https://kageki.hankyu.co.jp/news/20260730_002.html",
-      "category": "other",
-      "publishedAt": "2026-11-18T00:00:00+09:00",
-      "contentHash": "ff34692d9b246a1b",
-      "fetchedAt": "2026-10-30T17:29:18+09:00"
-    },
-    {
       "id": "7f24067dc8560d33",
       "companyId": "takarazuka",
       "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
@@ -1004,24 +1025,15 @@
       "fetchedAt": "2026-11-11T23:00:32+09:00"
     },
     {
-      "id": "b862617d46965ab1",
-      "companyId": "takarazuka",
-      "title": "＜ライブ配信＞雪組 宝塚バウホール公演『Snowing!!』",
-      "url": "https://kageki.hankyu.co.jp/news/20261111_005.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-11T00:00:00+09:00",
-      "contentHash": "ec2b34fdc3e55824",
-      "fetchedAt": "2026-11-11T23:00:32+09:00"
-    },
-    {
-      "id": "ea3704e654200c5b",
-      "companyId": "takarazuka",
-      "title": "＜ブルーレイ予約受付開始のお知らせ＞宙組シアター・ドラマシティ公演『酔いどれ御免！』",
-      "url": "https://shop.tca-pictures.net/shop/g/gTCAB-314/",
+      "id": "45fcea066aea8126",
+      "companyId": "shiki",
+      "title": "『はじまりの樹の神話～こそあどの森の物語～』『王様の耳はロバの耳』全国公演 明日19日（土）「四季の会」会員先行予約開始！",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038178.html",
       "category": "ticket",
-      "publishedAt": "2026-11-10T00:00:00+09:00",
-      "contentHash": "d21833b36a252d3f",
-      "fetchedAt": "2026-12-18T04:39:29+09:00"
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/07/hajimari_roba_mtthmn-thumb-500x373-41224.jpg",
+      "contentHash": "e1d9c4767ae33856",
+      "fetchedAt": "2026-12-18T14:00:43+09:00"
     },
     {
       "id": "e388f676d920aa0d",
@@ -1151,9 +1163,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html",
       "category": "ticket",
       "publishedAt": "2026-11-30T00:00:00+09:00",
+      "fetchedAt": "2026-11-30T16:53:33+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/02/0126cc96b2ed16e434a3b7cd5a73b0ca5a124b63-thumb-500x373-40215.jpg",
-      "contentHash": "c7d3524bb946d80c",
-      "fetchedAt": "2026-11-30T16:53:33+09:00"
+      "contentHash": "c7d3524bb946d80c"
     },
     {
       "id": "944fea235a1d4507",

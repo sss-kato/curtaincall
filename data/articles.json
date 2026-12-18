@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T14:00:43+09:00",
+  "generatedAt": "2026-12-18T20:06:36+09:00",
   "articles": [
     {
       "id": "63af4973fb8081fe",
       "companyId": "takarazuka",
-      "title": "（追）緊急システムメンテナンスのご案内",
+      "title": "（追）【復旧】緊急システムメンテナンスのご案内",
       "url": "https://kageki.hankyu.co.jp/news/20261217_10.html",
       "category": "other",
       "publishedAt": "2026-12-18T00:00:00+09:00",
-      "contentHash": "87a6c6aefd0581d8",
+      "contentHash": "d7e0f1b7f868be3b",
       "fetchedAt": "2026-12-17T23:09:49+09:00",
-      "updatedAt": "2026-12-18T14:00:43+09:00"
+      "updatedAt": "2026-12-18T20:06:36+09:00"
     },
     {
       "id": "9b14899c0c410247",
@@ -1015,14 +1015,25 @@
       "updatedAt": "2026-11-11T23:00:32+09:00"
     },
     {
-      "id": "0df851ded7de2161",
+      "id": "b862617d46965ab1",
       "companyId": "takarazuka",
-      "title": "＜PR映像＞宙組公演『The London Way』『Ivresse Vague』",
-      "url": "https://youtu.be/aiYXqH-QAjg",
-      "category": "other",
+      "title": "＜ライブ配信＞雪組 宝塚バウホール公演『Snowing!!』",
+      "url": "https://kageki.hankyu.co.jp/news/20261111_005.html",
+      "category": "streaming",
       "publishedAt": "2026-11-11T00:00:00+09:00",
-      "contentHash": "40a68404476e4a75",
-      "fetchedAt": "2026-11-11T23:00:32+09:00"
+      "contentHash": "ec2b34fdc3e55824",
+      "fetchedAt": "2026-12-18T20:06:36+09:00"
+    },
+    {
+      "id": "f4750bb9b064a961",
+      "companyId": "shiki",
+      "title": "【訃報】俳優・飯野おさみ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038183.html",
+      "category": "person",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "f66a62b5146ef1c5",
+      "fetchedAt": "2026-12-18T20:06:36+09:00"
     },
     {
       "id": "45fcea066aea8126",
@@ -1130,9 +1141,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038136.html",
       "category": "ticket",
       "publishedAt": "2026-12-01T00:00:00+09:00",
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "9b402091aacbe114",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
+      "contentHash": "9b402091aacbe114"
     },
     {
       "id": "4f99567442f766c2",

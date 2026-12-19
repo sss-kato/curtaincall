@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:02:58+09:00",
+  "generatedAt": "2026-12-19T09:16:51+09:00",
   "articles": [
     {
       "id": "63af4973fb8081fe",
@@ -1015,14 +1015,14 @@
       "updatedAt": "2026-11-11T23:00:32+09:00"
     },
     {
-      "id": "b862617d46965ab1",
+      "id": "0df851ded7de2161",
       "companyId": "takarazuka",
-      "title": "＜ライブ配信＞雪組 宝塚バウホール公演『Snowing!!』",
-      "url": "https://kageki.hankyu.co.jp/news/20261111_005.html",
-      "category": "streaming",
+      "title": "＜PR映像＞宙組公演『The London Way』『Ivresse Vague』",
+      "url": "https://youtu.be/aiYXqH-QAjg",
+      "category": "other",
       "publishedAt": "2026-11-11T00:00:00+09:00",
-      "contentHash": "ec2b34fdc3e55824",
-      "fetchedAt": "2026-12-19T06:02:58+09:00"
+      "contentHash": "40a68404476e4a75",
+      "fetchedAt": "2026-12-19T09:16:51+09:00"
     },
     {
       "id": "f4750bb9b064a961",

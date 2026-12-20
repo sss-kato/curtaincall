@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:03:40+09:00",
+  "generatedAt": "2026-12-20T19:43:01+09:00",
   "articles": [
     {
       "id": "231bc8f6732973a9",
@@ -142,8 +142,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261217_003.html",
       "category": "ticket",
       "publishedAt": "2026-12-17T00:00:00+09:00",
-      "contentHash": "f6d6c1fde452ade3",
-      "fetchedAt": "2026-12-17T16:03:29+09:00"
+      "fetchedAt": "2026-12-17T16:03:29+09:00",
+      "contentHash": "f6d6c1fde452ade3"
     },
     {
       "id": "f464551bd319cce7",
@@ -1026,6 +1026,17 @@
       "updatedAt": "2026-11-11T23:00:32+09:00"
     },
     {
+      "id": "170beb8ed32cd855",
+      "companyId": "shiki",
+      "title": "『ライオンキング』が日本上演28周年を迎えました",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038184.html",
+      "category": "other",
+      "publishedAt": "2026-12-20T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/261220_lk28th_news_thum-thumb-500x373-41963.jpg",
+      "contentHash": "c9ae2a988578c485",
+      "fetchedAt": "2026-12-20T19:43:01+09:00"
+    },
+    {
       "id": "f4750bb9b064a961",
       "companyId": "shiki",
       "title": "【訃報】俳優・飯野おさみ",
@@ -1131,9 +1142,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038130.html",
       "category": "other",
       "publishedAt": "2026-12-01T00:00:00+09:00",
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/11/261201_lk_news_00_thum-thumb-500x373-41883.jpg",
-      "contentHash": "08409e212ae342c9",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
+      "contentHash": "08409e212ae342c9"
     },
     {
       "id": "be894d2febd71752",

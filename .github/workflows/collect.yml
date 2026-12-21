@@ -213,7 +213,7 @@ jobs:
           ref: main                  # 既定の github.sha は collect の push より前の commit なので明示する（これを落とすと古い data/ を配信する）
           persist-credentials: false # このジョブは push しないのでトークンを .git/config に残さない
       - name: Pages 用にアップロード
-        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa   # v3.0.1
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf   # v5.0.1
         with:
           path: data                        # data/ をサイトのルートとして公開（D-01 §4.7）
       - id: deploy

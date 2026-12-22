@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T12:47:31+09:00",
+  "generatedAt": "2026-12-22T20:19:20+09:00",
   "articles": [
+    {
+      "id": "9cfac9b60e9cfb54",
+      "companyId": "takarazuka",
+      "title": "月組 副組長の就任について",
+      "url": "https://kageki.hankyu.co.jp/news/20261222_001.html",
+      "category": "person",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "contentHash": "0b24b6c85c784992",
+      "fetchedAt": "2026-12-22T20:19:20+09:00"
+    },
     {
       "id": "231bc8f6732973a9",
       "companyId": "takarazuka",
@@ -244,8 +254,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261215_009.html",
       "category": "new_work",
       "publishedAt": "2026-12-15T00:00:00+09:00",
-      "contentHash": "219dfd5a2582812d",
-      "fetchedAt": "2026-12-16T01:38:56+09:00"
+      "fetchedAt": "2026-12-16T01:38:56+09:00",
+      "contentHash": "219dfd5a2582812d"
     },
     {
       "id": "cd881ac38ac83298",
@@ -264,8 +274,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261215_001.html",
       "category": "ticket",
       "publishedAt": "2026-12-15T00:00:00+09:00",
-      "contentHash": "07b5acd5a637d7fb",
-      "fetchedAt": "2026-12-16T01:38:56+09:00"
+      "fetchedAt": "2026-12-16T01:38:56+09:00",
+      "contentHash": "07b5acd5a637d7fb"
     },
     {
       "id": "977b955a8bf893e4",
@@ -1013,17 +1023,6 @@
       "publishedAt": "2026-11-12T00:00:00+09:00",
       "fetchedAt": "2026-11-12T11:49:43+09:00",
       "contentHash": "6901878f9e53f58f"
-    },
-    {
-      "id": "4a4c19134aa512bc",
-      "companyId": "takarazuka",
-      "title": "（追）【テレビ】雪組生「ベストヒット歌謡祭2026」出演",
-      "url": "https://kageki.hankyu.co.jp/news/20261104_10.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-11T00:00:00+09:00",
-      "contentHash": "1b8e3f702c4f13d5",
-      "fetchedAt": "2026-11-04T23:18:18+09:00",
-      "updatedAt": "2026-11-11T23:00:32+09:00"
     },
     {
       "id": "5ede29e3502cecc8",

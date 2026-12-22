@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T14:14:36+09:00",
+  "generatedAt": "2026-12-22T12:47:31+09:00",
   "articles": [
     {
       "id": "231bc8f6732973a9",
@@ -1026,6 +1026,17 @@
       "updatedAt": "2026-11-11T23:00:32+09:00"
     },
     {
+      "id": "5ede29e3502cecc8",
+      "companyId": "shiki",
+      "title": "「四季の会」会員限定『ウィキッド』東京公演 事前抽選販売について",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/02/0126cc96b2ed16e434a3b7cd5a73b0ca5a124b63-thumb-500x373-40215.jpg",
+      "contentHash": "c7d3524bb946d80c",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
       "id": "7ea1a2da504b7f55",
       "companyId": "shiki",
       "title": "『ノートルダムの鐘』大阪公演 公演グッズのご紹介",
@@ -1131,9 +1142,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038140.html",
       "category": "other",
       "publishedAt": "2026-12-08T00:00:00+09:00",
+      "fetchedAt": "2026-12-09T01:30:24+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/1202_roba_00-thumb-500x373-41894.jpg",
-      "contentHash": "bf5f2add42fd564b",
-      "fetchedAt": "2026-12-09T01:30:24+09:00"
+      "contentHash": "bf5f2add42fd564b"
     },
     {
       "id": "dab2bea7724d80e4",
@@ -1189,17 +1200,6 @@
       "fetchedAt": "2026-11-30T16:53:33+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/RIG_mtthmn_2026-thumb-500x373-40818.jpg",
       "contentHash": "8476b571c8314f1d"
-    },
-    {
-      "id": "5ede29e3502cecc8",
-      "companyId": "shiki",
-      "title": "「四季の会」会員限定『ウィキッド』東京公演 事前抽選販売について",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-30T00:00:00+09:00",
-      "fetchedAt": "2026-11-30T16:53:33+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/02/0126cc96b2ed16e434a3b7cd5a73b0ca5a124b63-thumb-500x373-40215.jpg",
-      "contentHash": "c7d3524bb946d80c"
     },
     {
       "id": "944fea235a1d4507",
@@ -2371,6 +2371,18 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "69c508becc8dcfe0",
+      "companyId": "toho",
+      "title": "2027年夏 EXシアター有明『ムーラン・ルージュ！ザ・ミュージカル』キービジュアル解禁！",
+      "url": "https://www.tohostage.com/moulinmusical_japan/",
+      "category": "other",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/images/stage_topics_moulinmusical_japan2027_3.jpg",
+      "contentHash": "b9019907ae44e960",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "updatedAt": "2026-12-22T12:47:31+09:00"
+    },
+    {
       "id": "383842644c13922d",
       "companyId": "toho",
       "title": "ミュージカル作家・作曲家育成プログラム「Musical Theater Writing Program」の実施が決定しました。",
@@ -2575,9 +2587,9 @@
       "url": "https://www.tohostage.com/ragtime/",
       "category": "new_work",
       "publishedAt": "2026-08-14T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.toho.co.jp/images/41a873cc60e060a1642f6dccbb048a69ca408daa35f3a475285595114d73b9a1.jpg",
-      "contentHash": "dfc38ca85e57cdfd",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "dfc38ca85e57cdfd"
     },
     {
       "id": "582f5307fc1d03a3",
@@ -2600,17 +2612,6 @@
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.toho.co.jp/images/2b22682f71ebb09a359541aad6108d0abb5623b88e0ae3b44eb78e6a326313e3.jpg",
       "contentHash": "ec1d0fa5d8218ba0"
-    },
-    {
-      "id": "69c508becc8dcfe0",
-      "companyId": "toho",
-      "title": "2027年夏 EXシアター有明『ムーラン・ルージュ！ザ・ミュージカル』上演決定！",
-      "url": "https://www.tohostage.com/moulinmusical_japan/",
-      "category": "new_work",
-      "publishedAt": "2026-07-10T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.toho.co.jp/images/f972867d2ad60294abe9dad0bd8095639d06d2875c4e64501a352d236523d417.jpg",
-      "contentHash": "d4b479eccf116ffe"
     },
     {
       "id": "27beb62926f3ee05",

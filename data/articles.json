@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:48:28+09:00",
+  "generatedAt": "2026-12-23T22:34:03+09:00",
   "articles": [
     {
       "id": "68e6f5b0040724ce",
@@ -2368,6 +2368,16 @@
       "publishedAt": "2026-07-15T16:59:00+09:00",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "contentHash": "0831ddf44a688a39"
+    },
+    {
+      "id": "7cf896978d79fa53",
+      "companyId": "toho",
+      "title": "東宝ナビザーブ 電子チケット・公式リセール開始およびTOHO POINT付与タイミング変更のお知らせ",
+      "url": "https://www.tohostage.com/info-toho-navi2026_2.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-23T00:00:00+09:00",
+      "contentHash": "40174bd6ec217e52",
+      "fetchedAt": "2026-12-23T22:34:03+09:00"
     },
     {
       "id": "69c508becc8dcfe0",

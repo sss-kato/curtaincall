@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:19:20+09:00",
+  "generatedAt": "2026-12-23T14:48:28+09:00",
   "articles": [
+    {
+      "id": "68e6f5b0040724ce",
+      "companyId": "takarazuka",
+      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
+      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-23T00:00:00+09:00",
+      "contentHash": "f406c990ffa40fa2",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
     {
       "id": "9cfac9b60e9cfb54",
       "companyId": "takarazuka",
@@ -206,16 +216,6 @@
       "publishedAt": "2026-12-16T00:00:00+09:00",
       "fetchedAt": "2026-12-16T16:57:44+09:00",
       "contentHash": "68a74fa2f5d63c28"
-    },
-    {
-      "id": "68e6f5b0040724ce",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-16T00:00:00+09:00",
-      "contentHash": "f406c990ffa40fa2",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "222744cf0b7a4724",

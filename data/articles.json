@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T22:34:03+09:00",
+  "generatedAt": "2026-12-24T16:17:28+09:00",
   "articles": [
+    {
+      "id": "56374204b59baccc",
+      "companyId": "takarazuka",
+      "title": "＜その他の配役決定＞星組 東京国際フォーラム ホールC／梅田芸術劇場メインホール公演『大奥』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/ooku/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "contentHash": "31c3d7f02f13d109",
+      "fetchedAt": "2026-12-04T16:45:01+09:00",
+      "updatedAt": "2026-12-24T16:17:28+09:00"
+    },
+    {
+      "id": "2548a6e58f07d032",
+      "companyId": "takarazuka",
+      "title": "＜公演時間＞雪組 梅田芸術劇場メインホール公演",
+      "url": "https://kageki.hankyu.co.jp/news/20261224_003.html",
+      "category": "schedule",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "contentHash": "0ff1fe68b1ef2846",
+      "fetchedAt": "2026-12-24T16:17:28+09:00"
+    },
     {
       "id": "68e6f5b0040724ce",
       "companyId": "takarazuka",
@@ -553,16 +574,6 @@
       "fetchedAt": "2026-12-05T01:52:06+09:00"
     },
     {
-      "id": "56374204b59baccc",
-      "companyId": "takarazuka",
-      "title": "＜一部の配役決定＞星組 東京国際フォーラム ホールC／梅田芸術劇場メインホール公演『大奥』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/ooku/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-12-04T00:00:00+09:00",
-      "fetchedAt": "2026-12-04T16:45:01+09:00",
-      "contentHash": "5f4ca0a56450760c"
-    },
-    {
       "id": "14a8d8c0a174a01f",
       "companyId": "takarazuka",
       "title": "メディア出演情報",
@@ -1013,16 +1024,6 @@
       "fetchedAt": "2026-10-28T14:23:13+09:00",
       "contentHash": "0f7110948cef4f59",
       "updatedAt": "2026-11-12T19:53:08+09:00"
-    },
-    {
-      "id": "c6f9219569c136a1",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞花組公演『エリザベート－愛と死の輪舞－』新人公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261112_001.html",
-      "category": "schedule",
-      "publishedAt": "2026-11-12T00:00:00+09:00",
-      "fetchedAt": "2026-11-12T11:49:43+09:00",
-      "contentHash": "6901878f9e53f58f"
     },
     {
       "id": "5ede29e3502cecc8",

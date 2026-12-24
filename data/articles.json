@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T16:17:28+09:00",
+  "generatedAt": "2026-12-25T00:37:20+09:00",
   "articles": [
     {
       "id": "56374204b59baccc",
@@ -2062,12 +2062,13 @@
     {
       "id": "d406053a8edbd68c",
       "companyId": "horipro",
-      "title": "【重要】チケット保険ページへのアクセス障害に関するお知らせ",
+      "title": "チケット保険ページへのアクセス障害 復旧のお知らせ",
       "url": "https://horipro-stage.jp/special/info_20260604/",
       "category": "ticket",
-      "publishedAt": "2026-12-17T19:00:42+09:00",
-      "contentHash": "3940fc2a8b91abbb",
-      "fetchedAt": "2026-12-17T23:09:49+09:00"
+      "publishedAt": "2026-12-24T17:56:47+09:00",
+      "contentHash": "710f1607d67c989a",
+      "fetchedAt": "2026-12-17T23:09:49+09:00",
+      "updatedAt": "2026-12-25T00:37:20+09:00"
     },
     {
       "id": "87c4a7e7c548f0d6",

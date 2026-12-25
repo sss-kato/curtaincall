@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:37:20+09:00",
+  "generatedAt": "2026-12-25T11:22:45+09:00",
   "articles": [
+    {
+      "id": "0facd6fbf65ac576",
+      "companyId": "takarazuka",
+      "title": "外部出演「ディア・マーガレット」",
+      "url": "https://kageki.hankyu.co.jp/news/20261225_003.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "b1e2dd92bdf0ac64",
+      "fetchedAt": "2026-12-25T11:22:45+09:00"
+    },
+    {
+      "id": "b223bf3dc3932cf3",
+      "companyId": "takarazuka",
+      "title": "鳳月杏メモリアルブック「GLOW」好評発売中！",
+      "url": "https://kageki.hankyu.co.jp/news/20261031_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "16498f7e6a4ff701",
+      "fetchedAt": "2026-12-25T11:22:45+09:00"
+    },
     {
       "id": "56374204b59baccc",
       "companyId": "takarazuka",
@@ -1003,27 +1023,6 @@
       "publishedAt": "2026-11-14T00:00:00+09:00",
       "contentHash": "c66bfc090f344458",
       "fetchedAt": "2026-11-14T19:04:39+09:00"
-    },
-    {
-      "id": "78a86f4cfde1b267",
-      "companyId": "takarazuka",
-      "title": "（追）ライブマルチアングル配信の実施について",
-      "url": "https://kageki.hankyu.co.jp/news/20260809_007.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-14T00:00:00+09:00",
-      "contentHash": "f9192a8817ee3061",
-      "fetchedAt": "2026-11-11T23:00:32+09:00"
-    },
-    {
-      "id": "9e5634869b4429bb",
-      "companyId": "takarazuka",
-      "title": "＜その他の配役決定＞雪組 梅田芸術劇場メインホール／東京国際フォーラム ホールC公演『Monte-Cristo －le spectacle musical－』",
-      "url": "https://kageki.hankyu.co.jp/revue/2026/montecristo/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-11-12T00:00:00+09:00",
-      "fetchedAt": "2026-10-28T14:23:13+09:00",
-      "contentHash": "0f7110948cef4f59",
-      "updatedAt": "2026-11-12T19:53:08+09:00"
     },
     {
       "id": "5ede29e3502cecc8",

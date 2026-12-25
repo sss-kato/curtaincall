@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T11:22:45+09:00",
+  "generatedAt": "2026-12-25T19:11:42+09:00",
   "articles": [
+    {
+      "id": "4db906bd56144630",
+      "companyId": "takarazuka",
+      "title": "（再）チケットの不正転売禁止について",
+      "url": "https://kageki.hankyu.co.jp/news/20261008_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "858d0eecf698cc80",
+      "fetchedAt": "2026-12-17T16:03:29+09:00",
+      "updatedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
+      "id": "4584c73933f90f96",
+      "companyId": "takarazuka",
+      "title": "（追）＜TAKARAZUKA REVUE MUSIC＞12月配信のお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/revuemusic_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "b33642b1a051819f",
+      "fetchedAt": "2026-12-16T01:38:56+09:00",
+      "updatedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
+      "id": "d7e9da45593aff0e",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇 スタッフ採用情報について",
+      "url": "https://kageki.hankyu.co.jp/news/kageki_saiyonews.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "e1085caffbb00b4b",
+      "fetchedAt": "2026-12-25T19:11:42+09:00"
+    },
     {
       "id": "0facd6fbf65ac576",
       "companyId": "takarazuka",
@@ -21,6 +53,16 @@
       "publishedAt": "2026-12-25T00:00:00+09:00",
       "contentHash": "16498f7e6a4ff701",
       "fetchedAt": "2026-12-25T11:22:45+09:00"
+    },
+    {
+      "id": "977b955a8bf893e4",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
+      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "contentHash": "9dcf079458bbf67e",
+      "fetchedAt": "2026-11-25T21:33:58+09:00"
     },
     {
       "id": "56374204b59baccc",
@@ -167,16 +209,6 @@
       "fetchedAt": "2026-12-17T16:03:29+09:00"
     },
     {
-      "id": "4db906bd56144630",
-      "companyId": "takarazuka",
-      "title": "（追）チケットの不正転売禁止について",
-      "url": "https://kageki.hankyu.co.jp/news/20261008_001.html",
-      "category": "ticket",
-      "publishedAt": "2026-12-17T00:00:00+09:00",
-      "contentHash": "4c55da9c50d4d8e4",
-      "fetchedAt": "2026-12-17T16:03:29+09:00"
-    },
-    {
       "id": "6e8b54279a542edb",
       "companyId": "takarazuka",
       "title": "東京宝塚劇場チケットカウンターの営業について",
@@ -279,16 +311,6 @@
       "fetchedAt": "2026-12-16T01:38:56+09:00"
     },
     {
-      "id": "4584c73933f90f96",
-      "companyId": "takarazuka",
-      "title": "＜TAKARAZUKA REVUE MUSIC＞12月配信のお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/revuemusic_monthlineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-15T00:00:00+09:00",
-      "contentHash": "18f96bf22f84fc34",
-      "fetchedAt": "2026-12-16T01:38:56+09:00"
-    },
-    {
       "id": "8e380ac58193e774",
       "companyId": "takarazuka",
       "title": "公演ラインアップ【宝塚大劇場／東京宝塚劇場公演】＜2027年8月～11月・月組『泣くな道真－大宰府の詩－』『Ma Célébration!』＞",
@@ -317,16 +339,6 @@
       "publishedAt": "2026-12-15T00:00:00+09:00",
       "fetchedAt": "2026-12-16T01:38:56+09:00",
       "contentHash": "07b5acd5a637d7fb"
-    },
-    {
-      "id": "977b955a8bf893e4",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
-      "category": "other",
-      "publishedAt": "2026-12-15T00:00:00+09:00",
-      "contentHash": "9dcf079458bbf67e",
-      "fetchedAt": "2026-11-25T21:33:58+09:00"
     },
     {
       "id": "8fe1d862154970f1",
@@ -1015,14 +1027,37 @@
       "contentHash": "1f156fcef9a93a5a"
     },
     {
-      "id": "67dbd49b1f30981e",
-      "companyId": "takarazuka",
-      "title": "「宝塚歌劇の殿堂」入館料金の改定について",
-      "url": "https://kageki.hankyu.co.jp/news/20261114_002.html",
+      "id": "1f4a2921fd846a64",
+      "companyId": "shiki",
+      "title": "【中途採用情報】東京営業部・国際部 正社員（1/24締切）",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038201.html",
       "category": "other",
-      "publishedAt": "2026-11-14T00:00:00+09:00",
-      "contentHash": "c66bfc090f344458",
-      "fetchedAt": "2026-11-14T19:04:39+09:00"
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "723a307c7e621759",
+      "fetchedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
+      "id": "c45346a9a60c21fc",
+      "companyId": "shiki",
+      "title": "『ロボット・イン・ザ・ガーデン』京都・全国公演に向けて、合同取材会が行われました",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038197.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/261225_robot_kyoto_thum-thumb-500x373-41972.jpg",
+      "contentHash": "c696e2fdd4a6567a",
+      "fetchedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
+      "id": "2d2c65d8f41462aa",
+      "companyId": "shiki",
+      "title": "『オペラ座の怪人』名古屋公演開幕記念 特別企画を実施！",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/037804.html",
+      "category": "other",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
+      "contentHash": "b5a64683f728aa1f",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
       "id": "5ede29e3502cecc8",
@@ -1108,9 +1143,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038173.html",
       "category": "ticket",
       "publishedAt": "2026-12-12T00:00:00+09:00",
+      "fetchedAt": "2026-12-12T16:35:21+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
-      "contentHash": "6657243d17c501e1",
-      "fetchedAt": "2026-12-12T16:35:21+09:00"
+      "contentHash": "6657243d17c501e1"
     },
     {
       "id": "a17e3b885c255ab2",
@@ -1119,9 +1154,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038170.html",
       "category": "ticket",
       "publishedAt": "2026-12-11T00:00:00+09:00",
+      "fetchedAt": "2026-12-11T23:50:37+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/09ce5ab2e3d25cb0f135ae6a502d0fff8f65049e-thumb-500x373-40451.jpg",
-      "contentHash": "5948d102ea674abd",
-      "fetchedAt": "2026-12-11T23:50:37+09:00"
+      "contentHash": "5948d102ea674abd"
     },
     {
       "id": "1adfe7d5f22ad4e5",
@@ -1130,9 +1165,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/033713.html",
       "category": "other",
       "publishedAt": "2026-12-09T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "3f01562971ffac15",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "3f01562971ffac15"
     },
     {
       "id": "8600ca2496c5171c",
@@ -1630,17 +1665,6 @@
       "contentHash": "c8e92cd305c75657"
     },
     {
-      "id": "2d2c65d8f41462aa",
-      "companyId": "shiki",
-      "title": "『オペラ座の怪人』名古屋公演開幕記念 特別企画を実施！",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/037804.html",
-      "category": "other",
-      "publishedAt": "2026-09-10T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
-      "contentHash": "b5a64683f728aa1f"
-    },
-    {
       "id": "c1b02d31e7eeb7cc",
       "companyId": "shiki",
       "title": "『マンマ・ミーア！』広島公演に向けて――稽古が始まりました！",
@@ -2059,6 +2083,16 @@
       "contentHash": "7e8ccd3b2231b2ca"
     },
     {
+      "id": "86d0218fc8e0ff77",
+      "companyId": "horipro",
+      "title": "ミュージカル『ファインディング・ネバーランド』東京公演ご来場のお客様へのご案内",
+      "url": "https://horipro-stage.jp/news/findingneverland2027_information/",
+      "category": "other",
+      "publishedAt": "2026-12-25T16:59:00+09:00",
+      "contentHash": "4b85ded303ee4947",
+      "fetchedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
       "id": "d406053a8edbd68c",
       "companyId": "horipro",
       "title": "チケット保険ページへのアクセス障害 復旧のお知らせ",
@@ -2167,8 +2201,8 @@
       "url": "https://horipro-stage.jp/news/info_20261203/",
       "category": "other",
       "publishedAt": "2026-12-03T11:34:49+09:00",
-      "contentHash": "8dd1d416aa6922f7",
-      "fetchedAt": "2026-12-03T20:16:17+09:00"
+      "fetchedAt": "2026-12-03T20:16:17+09:00",
+      "contentHash": "8dd1d416aa6922f7"
     },
     {
       "id": "8ef659fdb87bf188",
@@ -2371,6 +2405,17 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "a888d9efad79b2f2",
+      "companyId": "toho",
+      "title": "Naoto Kaiho Concert『ever after』のLIVE配信が決定いたしました！",
+      "url": "https://www.tohostage.com/ever_after/stream.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_ever_after2026_2.jpg",
+      "contentHash": "db127a7aa9423702",
+      "fetchedAt": "2026-12-25T19:11:42+09:00"
+    },
+    {
       "id": "7cf896978d79fa53",
       "companyId": "toho",
       "title": "東宝ナビザーブ 電子チケット・公式リセール開始およびTOHO POINT付与タイミング変更のお知らせ",
@@ -2564,9 +2609,9 @@
       "url": "https://www.tohostage.com/freedom_of_choice/",
       "category": "new_work",
       "publishedAt": "2026-09-28T00:00:00+09:00",
+      "fetchedAt": "2026-10-16T14:43:46+09:00",
       "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_kera2027.jpg",
-      "contentHash": "9ebc90fad518bdf6",
-      "fetchedAt": "2026-10-16T14:43:46+09:00"
+      "contentHash": "9ebc90fad518bdf6"
     },
     {
       "id": "678c511707332ac0",

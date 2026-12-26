@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T11:53:02+09:00",
+  "generatedAt": "2026-12-26T18:42:13+09:00",
   "articles": [
+    {
+      "id": "b670cb358027499b",
+      "companyId": "takarazuka",
+      "title": "＜その他の配役決定＞星組 東京建物 Brillia HALL／梅田芸術劇場シアター・ドラマシティ公演『I am Heathcliff』",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-26T00:00:00+09:00",
+      "contentHash": "fb0c4a8360b3e63a",
+      "fetchedAt": "2026-12-08T13:13:32+09:00",
+      "updatedAt": "2026-12-26T18:42:13+09:00"
+    },
     {
       "id": "db0ee3d1ab63e10d",
       "companyId": "takarazuka",
@@ -12,6 +23,16 @@
       "contentHash": "354914f1b65e8339",
       "fetchedAt": "2026-12-11T23:50:37+09:00",
       "updatedAt": "2026-12-26T11:53:02+09:00"
+    },
+    {
+      "id": "825677fdae2b5d28",
+      "companyId": "takarazuka",
+      "title": "外部出演 アジア最大級のオールジャパンイベント「JAPAN EXPO THAILAND 2027」",
+      "url": "https://kageki.hankyu.co.jp/news/20261226_004.html",
+      "category": "other",
+      "publishedAt": "2026-12-26T00:00:00+09:00",
+      "contentHash": "6f3f0e26e08bae25",
+      "fetchedAt": "2026-12-26T18:42:13+09:00"
     },
     {
       "id": "4db906bd56144630",
@@ -556,16 +577,6 @@
       "fetchedAt": "2026-12-08T13:13:32+09:00"
     },
     {
-      "id": "b670cb358027499b",
-      "companyId": "takarazuka",
-      "title": "＜一部の配役決定＞星組 東京建物 Brillia HALL／梅田芸術劇場シアター・ドラマシティ公演『I am Heathcliff』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-12-08T00:00:00+09:00",
-      "fetchedAt": "2026-12-08T13:13:32+09:00",
-      "contentHash": "b55188eff7c76a93"
-    },
-    {
       "id": "a879e114bdda7261",
       "companyId": "takarazuka",
       "title": "宝塚大劇場各施設の営業体制（月組公演期間）について",
@@ -1016,16 +1027,6 @@
       "publishedAt": "2026-11-15T00:00:00+09:00",
       "fetchedAt": "2026-11-15T18:10:05+09:00",
       "contentHash": "9dcf079458bbf67e"
-    },
-    {
-      "id": "fac5b36e52224481",
-      "companyId": "takarazuka",
-      "title": "宝塚友の会「トークスペシャル in 宝塚」花組 無料配信の実施について",
-      "url": "https://kageki.hankyu.co.jp/news/20261115_002.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-15T00:00:00+09:00",
-      "fetchedAt": "2026-11-15T18:10:05+09:00",
-      "contentHash": "1f156fcef9a93a5a"
     },
     {
       "id": "1f4a2921fd846a64",

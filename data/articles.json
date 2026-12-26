@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T19:11:42+09:00",
+  "generatedAt": "2026-12-26T11:53:02+09:00",
   "articles": [
+    {
+      "id": "db0ee3d1ab63e10d",
+      "companyId": "takarazuka",
+      "title": "（追）宝塚大劇場レストラン 月組公演特別メニューについて",
+      "url": "https://kageki.hankyu.co.jp/news/20261211_001.html",
+      "category": "other",
+      "publishedAt": "2026-12-26T00:00:00+09:00",
+      "contentHash": "354914f1b65e8339",
+      "fetchedAt": "2026-12-11T23:50:37+09:00",
+      "updatedAt": "2026-12-26T11:53:02+09:00"
+    },
     {
       "id": "4db906bd56144630",
       "companyId": "takarazuka",
@@ -420,16 +431,6 @@
       "category": "other",
       "publishedAt": "2026-12-11T00:00:00+09:00",
       "contentHash": "50368c0464c4d799",
-      "fetchedAt": "2026-12-11T23:50:37+09:00"
-    },
-    {
-      "id": "db0ee3d1ab63e10d",
-      "companyId": "takarazuka",
-      "title": "宝塚大劇場レストラン 月組公演特別メニューについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261211_001.html",
-      "category": "other",
-      "publishedAt": "2026-12-11T00:00:00+09:00",
-      "contentHash": "fec4698b8d35872a",
       "fetchedAt": "2026-12-11T23:50:37+09:00"
     },
     {

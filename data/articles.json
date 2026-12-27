@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T18:42:13+09:00",
+  "generatedAt": "2026-12-27T16:00:26+09:00",
   "articles": [
+    {
+      "id": "518c49386e569fd8",
+      "companyId": "takarazuka",
+      "title": "＜主な配役決定（新人公演）＞宙組 宝塚大劇場／東京宝塚劇場公演『The London Way』新人公演",
+      "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/cast.html",
+      "category": "cast",
+      "publishedAt": "2026-12-27T00:00:00+09:00",
+      "contentHash": "11229f345643e67e",
+      "fetchedAt": "2026-11-07T16:00:03+09:00",
+      "updatedAt": "2026-12-27T16:00:26+09:00"
+    },
     {
       "id": "b670cb358027499b",
       "companyId": "takarazuka",
@@ -165,8 +176,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261217_10.html",
       "category": "other",
       "publishedAt": "2026-12-18T00:00:00+09:00",
-      "contentHash": "d7e0f1b7f868be3b",
       "fetchedAt": "2026-12-17T23:09:49+09:00",
+      "contentHash": "d7e0f1b7f868be3b",
       "updatedAt": "2026-12-18T20:06:36+09:00"
     },
     {
@@ -299,8 +310,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261216_001.html",
       "category": "ticket",
       "publishedAt": "2026-12-16T00:00:00+09:00",
-      "contentHash": "6e2efbec97b561bb",
-      "fetchedAt": "2026-12-16T16:57:44+09:00"
+      "fetchedAt": "2026-12-16T16:57:44+09:00",
+      "contentHash": "6e2efbec97b561bb"
     },
     {
       "id": "221838fa4e1fa31a",
@@ -309,8 +320,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261216_002.html",
       "category": "ticket",
       "publishedAt": "2026-12-16T00:00:00+09:00",
-      "contentHash": "f3021cf3cf58017d",
-      "fetchedAt": "2026-12-16T16:57:44+09:00"
+      "fetchedAt": "2026-12-16T16:57:44+09:00",
+      "contentHash": "f3021cf3cf58017d"
     },
     {
       "id": "89966c33bb3e0f77",
@@ -473,17 +484,6 @@
       "publishedAt": "2026-12-11T00:00:00+09:00",
       "contentHash": "4e15daebc74ed307",
       "fetchedAt": "2026-11-15T01:32:06+09:00"
-    },
-    {
-      "id": "518c49386e569fd8",
-      "companyId": "takarazuka",
-      "title": "＜その他の配役決定＞宙組 宝塚大劇場／東京宝塚劇場公演『The London Way』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/thelondonway/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-12-08T00:00:00+09:00",
-      "fetchedAt": "2026-11-07T16:00:03+09:00",
-      "contentHash": "163f8bbaafe4b031",
-      "updatedAt": "2026-12-09T01:30:24+09:00"
     },
     {
       "id": "69cb0223b8fedb16",
@@ -2757,6 +2757,16 @@
       "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
+      "id": "a9b1dcb6ebdd1d22",
+      "companyId": "shinkansen",
+      "title": "／バサラオ・天號星／WOWOW／2027年2月 再放送決定！",
+      "url": "https://blog.vi-shinkansen.co.jp/?p=14394",
+      "category": "streaming",
+      "publishedAt": "2026-12-27T12:00:00+09:00",
+      "contentHash": "862ab6c5fe4fc41c",
+      "fetchedAt": "2026-12-27T16:00:26+09:00"
+    },
+    {
       "id": "4639accd5a982e4e",
       "companyId": "shinkansen",
       "title": "／髑髏城／上演時間のお知らせ",
@@ -2854,8 +2864,8 @@
       "url": "https://blog.vi-shinkansen.co.jp/?p=14127",
       "category": "other",
       "publishedAt": "2026-11-12T12:00:00+09:00",
-      "contentHash": "211f75f21daa4041",
-      "fetchedAt": "2026-11-12T19:53:08+09:00"
+      "fetchedAt": "2026-11-12T19:53:08+09:00",
+      "contentHash": "211f75f21daa4041"
     },
     {
       "id": "c97e95ddf399efac",

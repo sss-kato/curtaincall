@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:00:26+09:00",
+  "generatedAt": "2026-12-28T14:57:17+09:00",
   "articles": [
+    {
+      "id": "ff46cfd6e633fb2d",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇 2027年ビジュアル 公開！",
+      "url": "https://kageki.hankyu.co.jp/news/20261228_001.html",
+      "category": "other",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "contentHash": "3d8265c868fe9647",
+      "fetchedAt": "2026-12-28T14:57:17+09:00"
+    },
     {
       "id": "518c49386e569fd8",
       "companyId": "takarazuka",
@@ -604,8 +614,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261021_10.html",
       "category": "other",
       "publishedAt": "2026-12-04T00:00:00+09:00",
-      "contentHash": "1bdc8b0d447508b7",
-      "fetchedAt": "2026-12-17T23:09:49+09:00"
+      "fetchedAt": "2026-12-17T23:09:49+09:00",
+      "contentHash": "1bdc8b0d447508b7"
     },
     {
       "id": "2624c8b0d8233946",
@@ -1019,14 +1029,59 @@
       "updatedAt": "2026-11-15T18:10:05+09:00"
     },
     {
-      "id": "49564c1a90b3427f",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "url": "https://kageki.hankyu.co.jp/news/20261115_003.html",
+      "id": "87380880c0d42cd9",
+      "companyId": "shiki",
+      "title": "『ロボット・イン・ザ・ガーデン』東京公演千秋楽 ライブ配信実施のお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038141.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/RIG_mtthmn_2026-thumb-500x373-40818.jpg",
+      "contentHash": "481773c31375294c",
+      "fetchedAt": "2026-12-28T14:57:17+09:00"
+    },
+    {
+      "id": "94e82defa0598416",
+      "companyId": "shiki",
+      "title": "「四季の会」会員限定『アナと雪の女王』大阪公演 事前抽選販売について",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038200.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/774a1adeb19969f5f3d80298ebf9ec515bd24b55-thumb-500x373-40735.jpg",
+      "contentHash": "a3ba15782a20a1e6",
+      "fetchedAt": "2026-12-28T14:57:17+09:00"
+    },
+    {
+      "id": "944fea235a1d4507",
+      "companyId": "shiki",
+      "title": "続報！『ゴースト＆レディ』映画館上映",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038110.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/11/gal_mtthmn-thumb-500x373-37144.jpg",
+      "contentHash": "fcbe8d3e3a19d3e0",
+      "fetchedAt": "2026-11-30T16:53:33+09:00"
+    },
+    {
+      "id": "cb3ba1aee882a371",
+      "companyId": "shiki",
+      "title": "「台本タブレット端末」貸出サービスのお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/036752.html",
       "category": "other",
-      "publishedAt": "2026-11-15T00:00:00+09:00",
-      "fetchedAt": "2026-11-15T18:10:05+09:00",
-      "contentHash": "9dcf079458bbf67e"
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "b5819ec5b6d4c625",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
+    },
+    {
+      "id": "fd45d02be54d78ec",
+      "companyId": "shiki",
+      "title": "「字幕グラス」貸出サービスのお知らせ",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/034522.html",
+      "category": "other",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "5f7c0ea2b5110de4",
+      "fetchedAt": "2026-09-23T16:00:04+09:00"
     },
     {
       "id": "1f4a2921fd846a64",
@@ -1090,9 +1145,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038184.html",
       "category": "other",
       "publishedAt": "2026-12-20T00:00:00+09:00",
+      "fetchedAt": "2026-12-20T19:43:01+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/261220_lk28th_news_thum-thumb-500x373-41963.jpg",
-      "contentHash": "c9ae2a988578c485",
-      "fetchedAt": "2026-12-20T19:43:01+09:00"
+      "contentHash": "c9ae2a988578c485"
     },
     {
       "id": "f4750bb9b064a961",
@@ -1101,9 +1156,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038183.html",
       "category": "person",
       "publishedAt": "2026-12-18T00:00:00+09:00",
+      "fetchedAt": "2026-12-18T20:06:36+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "f66a62b5146ef1c5",
-      "fetchedAt": "2026-12-18T20:06:36+09:00"
+      "contentHash": "f66a62b5146ef1c5"
     },
     {
       "id": "45fcea066aea8126",
@@ -1112,9 +1167,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038178.html",
       "category": "ticket",
       "publishedAt": "2026-12-18T00:00:00+09:00",
+      "fetchedAt": "2026-12-18T14:00:43+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/07/hajimari_roba_mtthmn-thumb-500x373-41224.jpg",
-      "contentHash": "e1d9c4767ae33856",
-      "fetchedAt": "2026-12-18T14:00:43+09:00"
+      "contentHash": "e1d9c4767ae33856"
     },
     {
       "id": "e388f676d920aa0d",
@@ -1123,9 +1178,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038179.html",
       "category": "other",
       "publishedAt": "2026-12-17T00:00:00+09:00",
+      "fetchedAt": "2026-12-17T16:03:29+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/3bf0bab97df29e1ca6a2c710cebc0f5a1fb42520-thumb-500x373-40769.jpg",
-      "contentHash": "2a0cd0a4668b550c",
-      "fetchedAt": "2026-12-17T16:03:29+09:00"
+      "contentHash": "2a0cd0a4668b550c"
     },
     {
       "id": "40887421f896e66e",
@@ -1134,9 +1189,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038171.html",
       "category": "other",
       "publishedAt": "2026-12-12T00:00:00+09:00",
+      "fetchedAt": "2026-12-12T16:35:21+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2025/12/lk_mtthmn_2512-thumb-500x373-39833.jpg",
-      "contentHash": "4d84edae7ed2bbf2",
-      "fetchedAt": "2026-12-12T16:35:21+09:00"
+      "contentHash": "4d84edae7ed2bbf2"
     },
     {
       "id": "66162e5f21ce75aa",
@@ -1236,28 +1291,6 @@
       "fetchedAt": "2026-11-30T16:53:33+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/05/RIG_mtthmn_2026-thumb-500x373-40818.jpg",
       "contentHash": "8476b571c8314f1d"
-    },
-    {
-      "id": "944fea235a1d4507",
-      "companyId": "shiki",
-      "title": "続報！『ゴースト＆レディ』映画館上映",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/038110.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-30T00:00:00+09:00",
-      "fetchedAt": "2026-11-30T16:53:33+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/11/gal_mtthmn-thumb-500x373-37144.jpg",
-      "contentHash": "fcbe8d3e3a19d3e0"
-    },
-    {
-      "id": "cb3ba1aee882a371",
-      "companyId": "shiki",
-      "title": "「台本タブレット端末」貸出サービスのお知らせ",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/036752.html",
-      "category": "other",
-      "publishedAt": "2026-11-30T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "b5819ec5b6d4c625"
     },
     {
       "id": "f759d128bcc66e5f",
@@ -1742,17 +1775,6 @@
       "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
       "contentHash": "4184b4c6ecb4584e"
-    },
-    {
-      "id": "fd45d02be54d78ec",
-      "companyId": "shiki",
-      "title": "「字幕グラス」貸出サービスのお知らせ",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/034522.html",
-      "category": "other",
-      "publishedAt": "2026-08-28T00:00:00+09:00",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
-      "contentHash": "5f7c0ea2b5110de4"
     },
     {
       "id": "9275aa9721dafc40",
@@ -2407,6 +2429,17 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "8d081a898417813b",
+      "companyId": "toho",
+      "title": "2027.6〜8 EXシアター有明『ムーラン・ルージュ！ザ・ミュージカル』オールキャスト、キャストスケジュール、チケット情報更新",
+      "url": "https://www.tohostage.com/moulinmusical_japan",
+      "category": "ticket",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/images/stage_topics_moulinmusical_japan2027_4.jpg",
+      "contentHash": "91d947eccc3d3be4",
+      "fetchedAt": "2026-12-28T14:57:17+09:00"
+    },
+    {
       "id": "a888d9efad79b2f2",
       "companyId": "toho",
       "title": "Naoto Kaiho Concert『ever after』のLIVE配信が決定いたしました！",
@@ -2588,9 +2621,9 @@
       "url": "https://www.tohostage.com/mozart/",
       "category": "cast",
       "publishedAt": "2026-09-29T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_mozart2027_2.jpg",
       "contentHash": "db6e6b445e1f15c4",
-      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "updatedAt": "2026-09-29T17:18:55+09:00"
     },
     {

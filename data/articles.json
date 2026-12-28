@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T14:57:17+09:00",
+  "generatedAt": "2026-12-29T01:15:19+09:00",
   "articles": [
     {
       "id": "ff46cfd6e633fb2d",
@@ -1029,6 +1029,17 @@
       "updatedAt": "2026-11-15T18:10:05+09:00"
     },
     {
+      "id": "bfff400a4897b8d9",
+      "companyId": "shiki",
+      "title": "『キャッツ』福岡公演に向けて――\"ご当地ゴミ\"製作レポート",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038239.html",
+      "category": "other",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/12/261228cats_gomi-thumb-500x373-42053.jpg",
+      "contentHash": "ae869ae95cb096e7",
+      "fetchedAt": "2026-12-29T01:15:19+09:00"
+    },
+    {
       "id": "87380880c0d42cd9",
       "companyId": "shiki",
       "title": "『ロボット・イン・ザ・ガーデン』東京公演千秋楽 ライブ配信実施のお知らせ",
@@ -1134,9 +1145,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/037849.html",
       "category": "other",
       "publishedAt": "2026-12-21T00:00:00+09:00",
+      "fetchedAt": "2026-10-09T10:57:20+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/09ce5ab2e3d25cb0f135ae6a502d0fff8f65049e-thumb-500x373-40451.jpg",
-      "contentHash": "ae386293456bc66c",
-      "fetchedAt": "2026-10-09T10:57:20+09:00"
+      "contentHash": "ae386293456bc66c"
     },
     {
       "id": "170beb8ed32cd855",

@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T01:15:19+09:00",
+  "generatedAt": "2026-12-29T17:04:32+09:00",
   "articles": [
+    {
+      "id": "68e6f5b0040724ce",
+      "companyId": "takarazuka",
+      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
+      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "contentHash": "f406c990ffa40fa2",
+      "fetchedAt": "2026-12-01T19:39:13+09:00"
+    },
+    {
+      "id": "e4a3b8bb26049da9",
+      "companyId": "takarazuka",
+      "title": "（追）瀬央ゆりあ ディナーショー",
+      "url": "https://kageki.hankyu.co.jp/news/20260730_002.html",
+      "category": "other",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "contentHash": "ff34692d9b246a1b",
+      "fetchedAt": "2026-10-30T17:29:18+09:00"
+    },
     {
       "id": "ff46cfd6e633fb2d",
       "companyId": "takarazuka",
@@ -139,16 +159,6 @@
       "fetchedAt": "2026-12-24T16:17:28+09:00"
     },
     {
-      "id": "68e6f5b0040724ce",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/takasqu_lineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-23T00:00:00+09:00",
-      "contentHash": "f406c990ffa40fa2",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
-    },
-    {
       "id": "9cfac9b60e9cfb54",
       "companyId": "takarazuka",
       "title": "月組 副組長の就任について",
@@ -220,16 +230,6 @@
       "publishedAt": "2026-12-18T00:00:00+09:00",
       "contentHash": "eb57af802295e7e6",
       "fetchedAt": "2026-12-18T14:00:43+09:00"
-    },
-    {
-      "id": "e4a3b8bb26049da9",
-      "companyId": "takarazuka",
-      "title": "（追）瀬央ゆりあ ディナーショー",
-      "url": "https://kageki.hankyu.co.jp/news/20260730_002.html",
-      "category": "other",
-      "publishedAt": "2026-12-18T00:00:00+09:00",
-      "contentHash": "ff34692d9b246a1b",
-      "fetchedAt": "2026-10-30T17:29:18+09:00"
     },
     {
       "id": "4851043e76fde7a1",
@@ -1029,6 +1029,28 @@
       "updatedAt": "2026-11-15T18:10:05+09:00"
     },
     {
+      "id": "96a2a3f733098256",
+      "companyId": "shiki",
+      "title": "【期間限定】 オフィシャルウェブショップ送料無料キャンペーンのご案内",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/038240.html",
+      "category": "other",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
+      "contentHash": "9ba2839c5af86df1",
+      "fetchedAt": "2026-12-29T17:04:32+09:00"
+    },
+    {
+      "id": "0ab16a6f364c9d0e",
+      "companyId": "shiki",
+      "title": "『バック・トゥ・ザ・フューチャー』東京公演 公演グッズのご紹介",
+      "url": "https://www.shiki.jp/navi/news/renewinfo/036717.html",
+      "category": "other",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/01/BTTF_news_thmn-thumb-500x373-35153.jpg",
+      "contentHash": "a7b7cf27ef9a7a62",
+      "fetchedAt": "2026-10-16T14:43:46+09:00"
+    },
+    {
       "id": "bfff400a4897b8d9",
       "companyId": "shiki",
       "title": "『キャッツ』福岡公演に向けて――\"ご当地ゴミ\"製作レポート",
@@ -1123,9 +1145,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/037804.html",
       "category": "other",
       "publishedAt": "2026-12-25T00:00:00+09:00",
+      "fetchedAt": "2026-09-23T16:00:04+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/03/36189a2185a3b440b2866909a5d4dc1206902f10-thumb-500x373-40278.jpg",
-      "contentHash": "b5a64683f728aa1f",
-      "fetchedAt": "2026-09-23T16:00:04+09:00"
+      "contentHash": "b5a64683f728aa1f"
     },
     {
       "id": "5ede29e3502cecc8",
@@ -1134,9 +1156,9 @@
       "url": "https://www.shiki.jp/navi/news/renewinfo/038111.html",
       "category": "ticket",
       "publishedAt": "2026-12-22T00:00:00+09:00",
+      "fetchedAt": "2026-11-30T16:53:33+09:00",
       "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2026/02/0126cc96b2ed16e434a3b7cd5a73b0ca5a124b63-thumb-500x373-40215.jpg",
-      "contentHash": "c7d3524bb946d80c",
-      "fetchedAt": "2026-11-30T16:53:33+09:00"
+      "contentHash": "c7d3524bb946d80c"
     },
     {
       "id": "7ea1a2da504b7f55",
@@ -1434,17 +1456,6 @@
       "fetchedAt": "2026-10-19T21:54:08+09:00",
       "thumbnail": "https://www.shiki.jp/navi/shared/images/noimage_1.png",
       "contentHash": "5aeef51fc41ef876"
-    },
-    {
-      "id": "0ab16a6f364c9d0e",
-      "companyId": "shiki",
-      "title": "『バック・トゥ・ザ・フューチャー』東京公演 公演グッズのご紹介",
-      "url": "https://www.shiki.jp/navi/news/renewinfo/036717.html",
-      "category": "other",
-      "publishedAt": "2026-10-16T00:00:00+09:00",
-      "fetchedAt": "2026-10-16T14:43:46+09:00",
-      "thumbnail": "https://www.shiki.jp/navi/news/assets_c/2024/01/BTTF_news_thmn-thumb-500x373-35153.jpg",
-      "contentHash": "a7b7cf27ef9a7a62"
     },
     {
       "id": "639530587e1e92f4",
@@ -2440,6 +2451,17 @@
       "contentHash": "0831ddf44a688a39"
     },
     {
+      "id": "81524cbfc4d97eea",
+      "companyId": "toho",
+      "title": "ミュージカル『SPY×FAMILY 2 爆弾犬篇&豪華客船篇』のディレイ配信が決定いたしました！",
+      "url": "https://www.tohostage.com/spy-family2/stream.html",
+      "category": "streaming",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_spy-family2_2026_2.jpg",
+      "contentHash": "760afa71db19bf76",
+      "fetchedAt": "2026-12-29T17:04:32+09:00"
+    },
+    {
       "id": "8d081a898417813b",
       "companyId": "toho",
       "title": "2027.6〜8 EXシアター有明『ムーラン・ルージュ！ザ・ミュージカル』オールキャスト、キャストスケジュール、チケット情報更新",
@@ -2621,9 +2643,9 @@
       "url": "https://www.tohostage.com/12kokuki_Live/",
       "category": "new_work",
       "publishedAt": "2026-09-30T00:00:00+09:00",
+      "fetchedAt": "2026-09-30T22:34:15+09:00",
       "thumbnail": "https://www.toho.co.jp/stage/topics/stage_topics_12kokuki_Live2027.jpg",
-      "contentHash": "b9288ac73c075226",
-      "fetchedAt": "2026-09-30T22:34:15+09:00"
+      "contentHash": "b9288ac73c075226"
     },
     {
       "id": "94795fd1a2dc5834",

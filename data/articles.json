@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T17:04:32+09:00",
+  "generatedAt": "2026-12-30T12:25:42+09:00",
   "articles": [
+    {
+      "id": "2cc71de5e54307a6",
+      "companyId": "takarazuka",
+      "title": "＜宝塚友の会 チケット先行販売「抽選方式」＞宝塚友の会 会員様限定 特別イベント『トークスペシャルin宝塚』宙組",
+      "url": "https://kageki.hankyu.co.jp/news/20261230_002.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-30T00:00:00+09:00",
+      "contentHash": "6e8e93495f0a1cc3",
+      "fetchedAt": "2026-12-30T12:25:42+09:00"
+    },
+    {
+      "id": "c52c360f89960007",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇Webチケットサービス システムメンテナンスのご案内",
+      "url": "https://kageki.hankyu.co.jp/news/20261230_001.html",
+      "category": "ticket",
+      "publishedAt": "2026-12-30T00:00:00+09:00",
+      "contentHash": "f6d6c1fde452ade3",
+      "fetchedAt": "2026-12-30T12:25:42+09:00"
+    },
+    {
+      "id": "c808d93a6501da4f",
+      "companyId": "takarazuka",
+      "title": "外部出演 服部天神宮福餅授け",
+      "url": "https://kageki.hankyu.co.jp/news/20261230_003.html",
+      "category": "other",
+      "publishedAt": "2026-12-30T00:00:00+09:00",
+      "contentHash": "f7e1d43e8e03c11e",
+      "fetchedAt": "2026-12-30T12:25:42+09:00"
+    },
     {
       "id": "68e6f5b0040724ce",
       "companyId": "takarazuka",
@@ -996,37 +1026,6 @@
       "publishedAt": "2026-11-17T00:00:00+09:00",
       "fetchedAt": "2026-11-17T12:40:23+09:00",
       "contentHash": "73a39dfd0ca40abf"
-    },
-    {
-      "id": "b563ca0b05a8006c",
-      "companyId": "takarazuka",
-      "title": "組替えについて",
-      "url": "https://kageki.hankyu.co.jp/news/20261117_003.html",
-      "category": "person",
-      "publishedAt": "2026-11-17T00:00:00+09:00",
-      "contentHash": "85c75fcd0de3c80e",
-      "fetchedAt": "2026-11-17T12:40:23+09:00"
-    },
-    {
-      "id": "1c62ce1c719c0d7f",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞宙組 KAAT神奈川芸術劇場公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261116_001.html",
-      "category": "schedule",
-      "publishedAt": "2026-11-16T00:00:00+09:00",
-      "fetchedAt": "2026-11-16T18:25:46+09:00",
-      "contentHash": "b4513e67f7e72ad4"
-    },
-    {
-      "id": "c38f767d4aa280f5",
-      "companyId": "takarazuka",
-      "title": "（追）＜一般前売＞花組 東京宝塚劇場公演『エリザベート－愛と死の輪舞－』",
-      "url": "https://kageki.hankyu.co.jp/news/20261114_001.html",
-      "category": "ticket",
-      "publishedAt": "2026-11-15T00:00:00+09:00",
-      "contentHash": "00ed19904844544d",
-      "fetchedAt": "2026-11-14T19:04:39+09:00",
-      "updatedAt": "2026-11-15T18:10:05+09:00"
     },
     {
       "id": "96a2a3f733098256",

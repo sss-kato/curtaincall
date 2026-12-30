@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T12:25:42+09:00",
+  "generatedAt": "2026-12-30T20:44:16+09:00",
   "articles": [
     {
       "id": "2cc71de5e54307a6",
@@ -174,8 +174,8 @@
       "url": "https://kageki.hankyu.co.jp/revue/2027/ooku/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-24T00:00:00+09:00",
-      "contentHash": "31c3d7f02f13d109",
       "fetchedAt": "2026-12-04T16:45:01+09:00",
+      "contentHash": "31c3d7f02f13d109",
       "updatedAt": "2026-12-24T16:17:28+09:00"
     },
     {
@@ -185,8 +185,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261224_003.html",
       "category": "schedule",
       "publishedAt": "2026-12-24T00:00:00+09:00",
-      "contentHash": "0ff1fe68b1ef2846",
-      "fetchedAt": "2026-12-24T16:17:28+09:00"
+      "fetchedAt": "2026-12-24T16:17:28+09:00",
+      "contentHash": "0ff1fe68b1ef2846"
     },
     {
       "id": "9cfac9b60e9cfb54",
@@ -988,6 +988,16 @@
       "fetchedAt": "2026-11-18T12:36:02+09:00"
     },
     {
+      "id": "b563ca0b05a8006c",
+      "companyId": "takarazuka",
+      "title": "組替えについて",
+      "url": "https://kageki.hankyu.co.jp/news/20261117_003.html",
+      "category": "person",
+      "publishedAt": "2026-11-17T00:00:00+09:00",
+      "contentHash": "85c75fcd0de3c80e",
+      "fetchedAt": "2026-12-30T20:44:16+09:00"
+    },
+    {
       "id": "7f24067dc8560d33",
       "companyId": "takarazuka",
       "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
@@ -1016,16 +1026,6 @@
       "publishedAt": "2026-11-17T00:00:00+09:00",
       "fetchedAt": "2026-11-17T12:40:23+09:00",
       "contentHash": "94d541e06cc6a197"
-    },
-    {
-      "id": "554939b97642b682",
-      "companyId": "takarazuka",
-      "title": "＜出演者決定＞花組 Kanadevia Hall ／梅田芸術劇場メインホール公演『Ave Mare!』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/avemare/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-11-17T00:00:00+09:00",
-      "fetchedAt": "2026-11-17T12:40:23+09:00",
-      "contentHash": "73a39dfd0ca40abf"
     },
     {
       "id": "96a2a3f733098256",

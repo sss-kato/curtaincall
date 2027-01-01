@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T20:44:16+09:00",
+  "generatedAt": "2027-01-01T12:42:42+09:00",
   "articles": [
+    {
+      "id": "bab8975ed21ae9ea",
+      "companyId": "takarazuka",
+      "title": "＜タカラヅカ・スカイ・ステージ＞2月ラインアップのお知らせ",
+      "url": "https://kageki.hankyu.co.jp/news/skystage_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "contentHash": "49af073275f5e3ae",
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
+      "updatedAt": "2027-01-01T12:42:42+09:00"
+    },
+    {
+      "id": "977b955a8bf893e4",
+      "companyId": "takarazuka",
+      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
+      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
+      "category": "other",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "contentHash": "9dcf079458bbf67e",
+      "fetchedAt": "2026-11-25T21:33:58+09:00"
+    },
     {
       "id": "2cc71de5e54307a6",
       "companyId": "takarazuka",
@@ -158,16 +179,6 @@
       "fetchedAt": "2026-12-25T11:22:45+09:00"
     },
     {
-      "id": "977b955a8bf893e4",
-      "companyId": "takarazuka",
-      "title": "宝塚歌劇デジタルカードコレクション「 My Gallery（マイ ギャラリー）」新パック登場！",
-      "url": "https://kageki.hankyu.co.jp/news/mygallery_packagedeal.html",
-      "category": "other",
-      "publishedAt": "2026-12-25T00:00:00+09:00",
-      "contentHash": "9dcf079458bbf67e",
-      "fetchedAt": "2026-11-25T21:33:58+09:00"
-    },
-    {
       "id": "56374204b59baccc",
       "companyId": "takarazuka",
       "title": "＜その他の配役決定＞星組 東京国際フォーラム ホールC／梅田芸術劇場メインホール公演『大奥』",
@@ -237,8 +248,8 @@
       "url": "https://shop.tca-pictures.net/shop/c/cbook/",
       "category": "other",
       "publishedAt": "2026-12-18T00:00:00+09:00",
-      "contentHash": "98652566ac6fba2d",
       "fetchedAt": "2026-09-23T16:00:04+09:00",
+      "contentHash": "98652566ac6fba2d",
       "updatedAt": "2026-12-18T14:00:43+09:00"
     },
     {
@@ -748,16 +759,6 @@
       "publishedAt": "2026-12-01T00:00:00+09:00",
       "fetchedAt": "2026-12-01T19:39:13+09:00",
       "contentHash": "f4c86768d7df206e"
-    },
-    {
-      "id": "bab8975ed21ae9ea",
-      "companyId": "takarazuka",
-      "title": "＜タカラヅカ・スカイ・ステージ＞1月ラインアップのお知らせ",
-      "url": "https://kageki.hankyu.co.jp/news/skystage_monthlineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-01T00:00:00+09:00",
-      "contentHash": "4440c7dcc53b955e",
-      "fetchedAt": "2026-12-01T19:39:13+09:00"
     },
     {
       "id": "f4a48f24485b5404",

@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T12:42:42+09:00",
+  "generatedAt": "2027-01-01T21:31:33+09:00",
   "articles": [
+    {
+      "id": "f464551bd319cce7",
+      "companyId": "takarazuka",
+      "title": "＜動画配信サービス タカラヅカ・オン・デマンド＞1月1日配信開始のラインアップ（悪魔城ドラキュラ（'25年花組・東京・千秋楽）他）",
+      "url": "https://kageki.hankyu.co.jp/news/vod_monthlineup.html",
+      "category": "streaming",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "contentHash": "5398a32d4e313c9a",
+      "fetchedAt": "2026-12-01T19:39:13+09:00",
+      "updatedAt": "2027-01-01T21:31:33+09:00"
+    },
     {
       "id": "bab8975ed21ae9ea",
       "companyId": "takarazuka",
@@ -12,6 +23,16 @@
       "contentHash": "49af073275f5e3ae",
       "fetchedAt": "2026-12-01T19:39:13+09:00",
       "updatedAt": "2027-01-01T12:42:42+09:00"
+    },
+    {
+      "id": "6ac477cfa7e456ed",
+      "companyId": "takarazuka",
+      "title": "（追）宝塚友の会イベント 宝塚大劇場「2027年 新春鏡開き」について",
+      "url": "https://kageki.hankyu.co.jp/news/20261105_003.html",
+      "category": "ticket",
+      "publishedAt": "2027-01-01T00:00:00+09:00",
+      "contentHash": "925310cc10c0bf8e",
+      "fetchedAt": "2027-01-01T21:31:33+09:00"
     },
     {
       "id": "977b955a8bf893e4",
@@ -269,8 +290,8 @@
       "url": "https://kageki.hankyu.co.jp/news/20261218_003.html",
       "category": "other",
       "publishedAt": "2026-12-18T00:00:00+09:00",
-      "contentHash": "eb57af802295e7e6",
-      "fetchedAt": "2026-12-18T14:00:43+09:00"
+      "fetchedAt": "2026-12-18T14:00:43+09:00",
+      "contentHash": "eb57af802295e7e6"
     },
     {
       "id": "4851043e76fde7a1",
@@ -331,17 +352,6 @@
       "publishedAt": "2026-12-17T00:00:00+09:00",
       "fetchedAt": "2026-12-17T16:03:29+09:00",
       "contentHash": "f6d6c1fde452ade3"
-    },
-    {
-      "id": "f464551bd319cce7",
-      "companyId": "takarazuka",
-      "title": "（追）＜動画配信サービス タカラヅカ・オン・デマンド＞12月15日配信開始のラインアップ（花の業平（'25年月組・全国）RRR × TAKA\"R\"AZUKA ～√Bheem～（'24年星組・宝塚・千秋楽）他）",
-      "url": "https://kageki.hankyu.co.jp/news/vod_monthlineup.html",
-      "category": "streaming",
-      "publishedAt": "2026-12-15T00:00:00+09:00",
-      "contentHash": "c09020d841cbf197",
-      "fetchedAt": "2026-12-01T19:39:13+09:00",
-      "updatedAt": "2026-12-16T01:38:56+09:00"
     },
     {
       "id": "8b413a3371ce17b5",
@@ -1017,16 +1027,6 @@
       "publishedAt": "2026-11-17T00:00:00+09:00",
       "fetchedAt": "2026-11-17T12:40:23+09:00",
       "contentHash": "cde1e62a02993760"
-    },
-    {
-      "id": "3c4e72389a7bd2a6",
-      "companyId": "takarazuka",
-      "title": "＜公演時間＞星組公演『RRR × TAKA”R”AZUKA ～√Rama～』新人公演",
-      "url": "https://kageki.hankyu.co.jp/news/20261117_002.html",
-      "category": "schedule",
-      "publishedAt": "2026-11-17T00:00:00+09:00",
-      "fetchedAt": "2026-11-17T12:40:23+09:00",
-      "contentHash": "94d541e06cc6a197"
     },
     {
       "id": "96a2a3f733098256",

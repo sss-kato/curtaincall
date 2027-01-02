@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:31:33+09:00",
+  "generatedAt": "2027-01-02T10:55:03+09:00",
   "articles": [
+    {
+      "id": "78a86f4cfde1b267",
+      "companyId": "takarazuka",
+      "title": "（追）ライブマルチアングル配信の実施について",
+      "url": "https://kageki.hankyu.co.jp/news/20260809_007.html",
+      "category": "streaming",
+      "publishedAt": "2027-01-02T00:00:00+09:00",
+      "contentHash": "f9192a8817ee3061",
+      "fetchedAt": "2027-01-02T10:55:03+09:00"
+    },
     {
       "id": "f464551bd319cce7",
       "companyId": "takarazuka",
@@ -1017,16 +1027,6 @@
       "publishedAt": "2026-11-17T00:00:00+09:00",
       "fetchedAt": "2026-11-17T22:04:50+09:00",
       "contentHash": "f406c990ffa40fa2"
-    },
-    {
-      "id": "1b1936236c077ab9",
-      "companyId": "takarazuka",
-      "title": "＜出演者決定＞花組 日本青年館ホール ／梅田芸術劇場シアター・ドラマシティ 公演『にぎたつの海に月出づ』",
-      "url": "https://kageki.hankyu.co.jp/revue/2027/nigitatsunoumi/cast.html",
-      "category": "cast",
-      "publishedAt": "2026-11-17T00:00:00+09:00",
-      "fetchedAt": "2026-11-17T12:40:23+09:00",
-      "contentHash": "cde1e62a02993760"
     },
     {
       "id": "96a2a3f733098256",

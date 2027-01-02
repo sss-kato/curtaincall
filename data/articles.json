@@ -1,7 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T10:55:03+09:00",
+  "generatedAt": "2027-01-02T17:59:37+09:00",
   "articles": [
+    {
+      "id": "d9d37518d80bab01",
+      "companyId": "takarazuka",
+      "title": "＜一般前売＞星組 東京建物 Brillia HALL公演『I am Heathcliff』",
+      "url": "https://kageki.hankyu.co.jp/news/20270102_001.html",
+      "category": "ticket",
+      "publishedAt": "2027-01-02T00:00:00+09:00",
+      "contentHash": "c8da19e5b411390b",
+      "fetchedAt": "2027-01-02T17:59:37+09:00"
+    },
     {
       "id": "78a86f4cfde1b267",
       "companyId": "takarazuka",
@@ -132,8 +142,8 @@
       "url": "https://kageki.hankyu.co.jp/revue/2027/iamheathcliff/cast.html",
       "category": "cast",
       "publishedAt": "2026-12-26T00:00:00+09:00",
-      "contentHash": "fb0c4a8360b3e63a",
       "fetchedAt": "2026-12-08T13:13:32+09:00",
+      "contentHash": "fb0c4a8360b3e63a",
       "updatedAt": "2026-12-26T18:42:13+09:00"
     },
     {
@@ -1017,16 +1027,6 @@
       "publishedAt": "2026-11-17T00:00:00+09:00",
       "contentHash": "85c75fcd0de3c80e",
       "fetchedAt": "2026-12-30T20:44:16+09:00"
-    },
-    {
-      "id": "7f24067dc8560d33",
-      "companyId": "takarazuka",
-      "title": "動画配信サービス“TAKARAZUKA SQUARE【タカスク】”ラインアップ更新！",
-      "url": "https://kageki.hankyu.co.jp/news/20261117_006.html",
-      "category": "streaming",
-      "publishedAt": "2026-11-17T00:00:00+09:00",
-      "fetchedAt": "2026-11-17T22:04:50+09:00",
-      "contentHash": "f406c990ffa40fa2"
     },
     {
       "id": "96a2a3f733098256",
